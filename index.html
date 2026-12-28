@@ -1,0 +1,4719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>English Synonyms Practice — Exam Code 003 (50 Questions) | Abhiuyen</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink: #15171E;
+    --ink-soft: #2E3240;
+    --muted: #5C6274;
+    --paper: #FFFDF7;
+    --canvas: #F5F1E6;
+    --surface: #FAF7EE;
+    --line: #DCD5C5;
+    --coral: #FF5A36;
+    --amber: #F5B82E;
+    --emerald: #10B981;
+    --emerald-bg: #E6F8F1;
+    --emerald-ink: #065F46;
+    --royal: #2563EB;
+    --royal-bg: #EBF2FF;
+    --danger: #DC2626;
+    --danger-bg: #FEECEC;
+    --indigo-vi: #282888;
+    --indigo-vi-bg: #EEF0FF;
+    --shadow-sm: 2px 2px 0 var(--ink);
+    --shadow-md: 4px 4px 0 var(--ink);
+    --shadow-lg: 6px 6px 0 var(--ink);
+    --hl-1: #FDE68A;
+    --hl-2: #A7F3D0;
+    --hl-3: #BAE6FD;
+    --hl-4: #FECDD3;
+    --hl-5: #DDD6FE;
+    --left-ratio: 68%;
+  }
+
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button, input, select, textarea { font-family: inherit; }
+
+  /* SIGNATURE POP DOSSIER STRIPE */
+  .dossier-stripe {
+    height: 7px;
+    width: 100%;
+    background: linear-gradient(90deg, var(--coral) 0% 25%, var(--amber) 25% 50%, var(--emerald) 50% 75%, var(--royal) 75% 100%);
+  }
+
+  /* HERO HEADER (ENGLISH ONLY) */
+  .hero {
+    background: var(--ink);
+    color: var(--paper);
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    border-bottom: 2px solid var(--ink);
+  }
+  .hero-inner {
+    max-width: 1460px;
+    margin: 0 auto;
+    padding: 12px 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .hero-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+  }
+  .paper-code-badge {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    background: var(--coral);
+    color: #fff;
+    padding: 5px 9px;
+    border: 2px solid var(--paper);
+    border-radius: 4px;
+    white-space: nowrap;
+    box-shadow: 2px 2px 0 rgba(255,255,255,0.22);
+  }
+  .hero-titles { min-width: 0; }
+  .hero-title {
+    margin: 0;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(15px, 1.8vw, 20px);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    color: var(--paper);
+    line-height: 1.15;
+  }
+  .hero-sub {
+    font-size: 11.5px;
+    color: #C7CBD6;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .hero-slogan {
+    color: var(--amber);
+    font-weight: 600;
+    letter-spacing: 0.02em;
+  }
+
+  .hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  /* MODE TOGGLE */
+  .segmented {
+    display: inline-flex;
+    background: #232733;
+    border: 1.5px solid #42485B;
+    border-radius: 6px;
+    padding: 2px;
+  }
+  .seg-btn {
+    background: transparent;
+    border: none;
+    color: #C9CEDB;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 11px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.15s ease;
+    white-space: nowrap;
+  }
+  .seg-btn.active {
+    background: var(--paper);
+    color: var(--ink);
+  }
+  .seg-btn.test-active {
+    background: var(--amber);
+    color: var(--ink);
+  }
+
+  /* BUTTONS */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 6px 11px;
+    border-radius: 6px;
+    border: 2px solid var(--ink);
+    background: var(--paper);
+    color: var(--ink);
+    cursor: pointer;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.1s, box-shadow 0.1s, background 0.15s;
+    white-space: nowrap;
+  }
+  .btn:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--ink); }
+  .btn:active { transform: translate(1px, 1px); box-shadow: 1px 1px 0 var(--ink); }
+  .btn-dark { background: #232733; color: var(--paper); border-color: #545B70; box-shadow: 2px 2px 0 #000; }
+  .btn-dark:hover { background: #2F3546; }
+  .btn-dark.active { background: var(--royal); border-color: var(--paper); color: #fff; }
+  .btn-coral { background: var(--coral); color: #fff; }
+  .btn-emerald { background: var(--emerald); color: #fff; }
+  .btn-amber { background: var(--amber); color: var(--ink); }
+  .btn-royal { background: var(--royal); color: #fff; }
+  .btn-sm { padding: 4px 8px; font-size: 11px; box-shadow: 1.5px 1.5px 0 var(--ink); }
+  .btn:disabled { opacity: 0.45; cursor: not-allowed; transform: none !important; }
+  .badge-count {
+    font-family: 'JetBrains Mono', monospace;
+    background: var(--coral);
+    color: #fff;
+    padding: 1px 6px;
+    border-radius: 99px;
+    font-size: 10.5px;
+    line-height: 1.3;
+  }
+
+  /* INSTRUCTIONS STRIP (ENGLISH ONLY) */
+  .instructions-bar {
+    max-width: 1460px;
+    margin: 14px auto 0;
+    padding: 0 18px;
+  }
+  .instructions-card {
+    background: var(--paper);
+    border: 2px solid var(--ink);
+    box-shadow: var(--shadow-sm);
+    border-radius: 8px;
+    padding: 10px 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 12.5px;
+  }
+  .instructions-text strong { font-family: 'Space Grotesk', sans-serif; }
+  .candidate-strip {
+    display: none;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  body.mode-test .candidate-strip { display: flex; }
+  .cand-input {
+    border: 1.5px solid var(--ink);
+    border-radius: 5px;
+    padding: 4px 8px;
+    font-size: 12px;
+    background: #fff;
+    width: 140px;
+  }
+  .timer-chip {
+    display: none;
+    align-items: center;
+    gap: 6px;
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    font-size: 13px;
+    background: var(--amber);
+    color: var(--ink);
+    border: 2px solid var(--paper);
+    border-radius: 6px;
+    padding: 4px 9px;
+  }
+  body.mode-test .timer-chip { display: inline-flex; }
+  .timer-chip.warn { background: #F97316; color: #fff; }
+  .timer-chip.crit { background: var(--danger); color: #fff; animation: pulse 1s infinite; }
+  @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.72; } }
+
+  /* MAIN SPLIT WORKSPACE */
+  .workspace {
+    max-width: 1460px;
+    margin: 14px auto 26px;
+    padding: 0 18px;
+    display: grid;
+    grid-template-columns: minmax(0, var(--left-ratio)) 12px minmax(290px, 1fr);
+    gap: 0;
+    align-items: start;
+  }
+  .resizer {
+    width: 12px;
+    cursor: col-resize;
+    align-self: stretch;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    touch-action: none;
+  }
+  .resizer::before {
+    content: "";
+    width: 4px;
+    height: 64px;
+    border-radius: 99px;
+    background: #C7BFA9;
+    transition: background 0.15s, height 0.15s;
+  }
+  .resizer:hover::before, .resizer.dragging::before { background: var(--coral); height: 96px; }
+
+  /* LEFT PAPER PANEL */
+  .paper-panel {
+    background: var(--paper);
+    border: 2px solid var(--ink);
+    box-shadow: var(--shadow-md);
+    border-radius: 10px;
+    overflow: hidden;
+    min-width: 0;
+  }
+  .toolbar {
+    background: var(--surface);
+    border-bottom: 2px solid var(--ink);
+    padding: 10px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  .toolbar-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .part-tabs, .filter-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .chip {
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 4px 9px;
+    border-radius: 99px;
+    border: 1.5px solid var(--ink);
+    background: #fff;
+    color: var(--ink);
+    cursor: pointer;
+    transition: 0.12s;
+  }
+  .chip:hover { background: #F1EBDA; }
+  .chip.active { background: var(--ink); color: var(--paper); }
+  .chip.chip-wrong.active { background: var(--danger); border-color: var(--danger); color: #fff; }
+  .chip.chip-ok.active { background: var(--emerald); border-color: var(--emerald); color: #fff; }
+  .chip.chip-flag.active { background: var(--amber); color: var(--ink); }
+
+  /* HIGHLIGHTER DOCK */
+  .hl-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    font-size: 11.5px;
+    font-weight: 600;
+  }
+  .hl-label { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; }
+  .swatch {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 2px solid var(--ink);
+    cursor: pointer;
+    transition: transform 0.12s;
+    position: relative;
+  }
+  .swatch:hover { transform: scale(1.12); }
+  .swatch.active { box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--ink); }
+  .tool-pill {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 5px;
+    border: 1.5px solid var(--ink);
+    background: #fff;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .tool-pill.active { background: var(--coral); color: #fff; }
+
+  mark.hl {
+    padding: 0 2px;
+    border-radius: 3px;
+    color: inherit;
+    cursor: pointer;
+  }
+  mark.hl-1 { background: var(--hl-1); }
+  mark.hl-2 { background: var(--hl-2); }
+  mark.hl-3 { background: var(--hl-3); }
+  mark.hl-4 { background: var(--hl-4); }
+  mark.hl-5 { background: var(--hl-5); }
+  body.eraser-mode mark.hl:hover {
+    outline: 2px dashed var(--danger);
+    opacity: 0.65;
+  }
+
+  /* QUESTIONS LIST & CARD */
+  .questions-container {
+    padding: 14px 16px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .part-divider {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 2px solid var(--ink);
+    border-bottom: 1.5px solid var(--ink);
+    background: #F4EFE1;
+    padding: 6px 12px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    font-size: 12.5px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-top: 4px;
+    border-radius: 4px;
+  }
+  .part-divider span.p-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--coral);
+  }
+
+  .q-card {
+    background: #FFFFFF;
+    border: 1.5px solid var(--ink);
+    border-radius: 8px;
+    padding: 13px 15px;
+    transition: box-shadow 0.15s, border-color 0.15s;
+    position: relative;
+  }
+  .q-card:hover { box-shadow: 2px 2px 0 rgba(21,23,30,0.22); }
+  .q-card.is-correct { border-left: 5px solid var(--emerald); }
+  .q-card.is-wrong { border-left: 5px solid var(--danger); }
+  .q-card.is-flagged { border-top: 3px solid var(--amber); }
+  .q-card.focus-highlight { box-shadow: 0 0 0 3px var(--royal); }
+
+  .q-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .q-meta {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+  }
+  .q-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    background: var(--ink);
+    color: var(--paper);
+    padding: 2px 8px;
+    border-radius: 4px;
+  }
+  .q-part-badge {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    color: var(--muted);
+    background: #F4EFE1;
+    border: 1px solid var(--line);
+    padding: 1px 6px;
+    border-radius: 4px;
+  }
+  .q-status-tag {
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 1px 7px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .q-status-tag.ok { background: var(--emerald-bg); color: var(--emerald-ink); border: 1px solid var(--emerald); }
+  .q-status-tag.bad { background: var(--danger-bg); color: var(--danger); border: 1px solid var(--danger); }
+
+  .q-actions { display: flex; align-items: center; gap: 5px; }
+  .icon-btn {
+    border: 1.5px solid var(--line);
+    background: #fff;
+    color: var(--ink-soft);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 7px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.12s;
+  }
+  .icon-btn:hover { border-color: var(--ink); background: #F5F1E6; }
+  .icon-btn.flagged { background: var(--amber); border-color: var(--ink); color: var(--ink); }
+  .icon-btn.vi-on { background: var(--indigo-vi); border-color: var(--indigo-vi); color: #fff; }
+  body.mode-test .only-practice { display: none !important; }
+  body.mode-practice .only-test { display: none !important; }
+
+  .q-stem {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--ink);
+    margin: 0 0 8px;
+    line-height: 1.62;
+  }
+  u.target-ul {
+    text-decoration: underline;
+    text-decoration-thickness: 2.2px;
+    text-underline-offset: 3px;
+    text-decoration-color: var(--coral);
+    font-weight: 700;
+    background: rgba(255, 90, 54, 0.08);
+    padding: 0 2px;
+    border-radius: 2px;
+  }
+  .vi-stem {
+    display: none;
+    margin: 4px 0 10px;
+    padding: 6px 10px;
+    background: var(--indigo-vi-bg);
+    border-left: 3px solid var(--indigo-vi);
+    color: var(--indigo-vi);
+    font-size: 13.5px;
+    border-radius: 0 5px 5px 0;
+  }
+  .vi-stem.show { display: block; }
+  u.vi-ul {
+    text-decoration: underline;
+    text-decoration-thickness: 1.8px;
+    text-underline-offset: 2px;
+    font-weight: 700;
+  }
+
+  /* OPTIONS GRID */
+  .opts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .opts-grid.short-opts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .opt-btn {
+    text-align: left;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 10px;
+    border: 1.5px solid var(--line);
+    border-radius: 6px;
+    background: #FFFDF9;
+    cursor: pointer;
+    transition: 0.12s;
+    color: var(--ink);
+    font-size: 13.5px;
+    line-height: 1.4;
+  }
+  .opt-btn:hover { border-color: var(--ink); background: #FAF5E6; }
+  .opt-letter {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    font-size: 12px;
+    min-width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 1.5px solid var(--ink);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .opt-text-wrap { min-width: 0; flex: 1; }
+  .opt-vi {
+    display: none;
+    font-size: 12px;
+    color: var(--indigo-vi);
+    margin-top: 3px;
+    font-style: italic;
+  }
+  .opt-vi.show { display: block; }
+
+  .opt-btn.selected {
+    border-color: var(--royal);
+    background: var(--royal-bg);
+    box-shadow: inset 0 0 0 1px var(--royal);
+  }
+  .opt-btn.selected .opt-letter { background: var(--royal); color: #fff; border-color: var(--royal); }
+
+  .opt-btn.correct {
+    border-color: var(--emerald);
+    background: var(--emerald-bg);
+    box-shadow: inset 0 0 0 1px var(--emerald);
+  }
+  .opt-btn.correct .opt-letter { background: var(--emerald); color: #fff; border-color: var(--emerald); }
+
+  .opt-btn.wrong {
+    border-color: var(--danger);
+    background: var(--danger-bg);
+    box-shadow: inset 0 0 0 1px var(--danger);
+  }
+  .opt-btn.wrong .opt-letter { background: var(--danger); color: #fff; border-color: var(--danger); }
+
+  /* EXPLANATION / TRAP / COLLOC / VOCAB */
+  .exp-panel {
+    display: none;
+    margin-top: 11px;
+    border-top: 1.5px dashed var(--line);
+    padding-top: 10px;
+    font-size: 13px;
+  }
+  .exp-panel.show { display: block; }
+  .exp-box {
+    background: #F4F9F6;
+    border-left: 4px solid var(--emerald);
+    padding: 7px 11px;
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 7px;
+  }
+  .trap-box {
+    background: #FFF3F2;
+    border-left: 4px solid var(--danger);
+    padding: 6px 11px;
+    border-radius: 0 6px 6px 0;
+    margin-bottom: 7px;
+    font-size: 12.5px;
+    color: #7F1D1D;
+  }
+  .trap-tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-weight: 700;
+    color: var(--danger);
+    margin-right: 4px;
+  }
+  .notes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 8px;
+  }
+  .note-box {
+    background: #FAF7EE;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 7px 9px;
+    font-size: 12px;
+  }
+  .note-title {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+  .note-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 2px 0;
+    border-bottom: 1px dotted #E3DCCB;
+  }
+  .note-item:last-child { border-bottom: none; }
+  .note-item-btns { display: flex; gap: 3px; flex-shrink: 0; }
+  .mini-act {
+    border: 1px solid var(--line);
+    background: #fff;
+    border-radius: 4px;
+    font-size: 10px;
+    padding: 1px 5px;
+    cursor: pointer;
+    font-weight: 700;
+  }
+  .mini-act:hover { border-color: var(--ink); background: var(--amber); }
+
+  /* FOCUS VIEW NAV */
+  .focus-nav {
+    display: none;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    border-top: 2px solid var(--ink);
+    background: var(--surface);
+  }
+  .focus-nav.show { display: flex; }
+
+  .paper-footer-submit {
+    display: none;
+    padding: 14px 16px;
+    border-top: 2px solid var(--ink);
+    background: #FFF7E0;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  body.mode-test .paper-footer-submit { display: flex; }
+
+  /* RIGHT OMR & STATS DOCK */
+  .omr-panel {
+    background: var(--paper);
+    border: 2px solid var(--ink);
+    box-shadow: var(--shadow-md);
+    border-radius: 10px;
+    overflow: hidden;
+    position: sticky;
+    top: 84px;
+    max-height: calc(100vh - 102px);
+    display: flex;
+    flex-direction: column;
+  }
+  .omr-head {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 10px 13px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-bottom: 1.5px solid var(--ink);
+    background: var(--surface);
+  }
+  .stat-cell {
+    padding: 8px 4px;
+    text-align: center;
+    border-right: 1px solid var(--line);
+  }
+  .stat-cell:last-child { border-right: none; }
+  .stat-val {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+  .stat-lbl { font-size: 10px; color: var(--muted); text-transform: uppercase; font-weight: 600; margin-top: 2px; }
+  .c-ok { color: var(--emerald-ink); }
+  .c-bad { color: var(--danger); }
+  .c-blue { color: var(--royal); }
+
+  .omr-body {
+    padding: 10px;
+    overflow-y: auto;
+    flex: 1;
+  }
+  .omr-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 10px;
+  }
+  .omr-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3px 5px;
+    border-radius: 4px;
+    border: 1px solid transparent;
+    cursor: pointer;
+  }
+  .omr-row:hover { background: #F1EBDA; }
+  .omr-row.active-q { background: var(--royal-bg); border-color: var(--royal); }
+  .omr-row.is-flagged .omr-qnum { background: var(--amber); color: var(--ink); }
+  .omr-qnum {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    min-width: 22px;
+    text-align: center;
+    border-radius: 3px;
+    padding: 1px 2px;
+  }
+  .omr-bubbles { display: flex; gap: 4px; }
+  .bubble {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 1.5px solid var(--ink);
+    background: #fff;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+  }
+  .bubble.picked { background: var(--ink); color: #fff; }
+  .bubble.ok { background: var(--emerald); border-color: var(--emerald-ink); color: #fff; }
+  .bubble.bad { background: var(--danger); border-color: var(--danger); color: #fff; }
+
+  .omr-foot {
+    border-top: 2px solid var(--ink);
+    background: var(--surface);
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  /* FLOATING SELECTION POPUP */
+  #sel-popup {
+    position: fixed;
+    z-index: 120;
+    display: none;
+    background: var(--ink);
+    color: var(--paper);
+    border: 2px solid var(--paper);
+    box-shadow: var(--shadow-md);
+    border-radius: 8px;
+    padding: 5px 7px;
+    align-items: center;
+    gap: 5px;
+  }
+  #sel-popup.show { display: inline-flex; }
+  #sel-popup .sw-pop {
+    width: 19px;
+    height: 19px;
+    border-radius: 50%;
+    border: 1.5px solid #fff;
+    cursor: pointer;
+  }
+  #sel-popup .pop-btn {
+    border: 1px solid #575E75;
+    background: #262A38;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 7px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  #sel-popup .pop-btn:hover { background: var(--coral); border-color: var(--coral); }
+
+  /* VOCAB DRAWER */
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(21,23,30,0.52);
+    z-index: 140;
+    display: none;
+    justify-content: flex-end;
+  }
+  .drawer-backdrop.show { display: flex; }
+  .drawer {
+    width: min(440px, 100vw);
+    height: 100%;
+    background: var(--paper);
+    border-left: 3px solid var(--ink);
+    display: flex;
+    flex-direction: column;
+    box-shadow: -6px 0 24px rgba(0,0,0,0.22);
+  }
+  .drawer-head {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 13px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .drawer-head h3 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 16px; }
+  .drawer-controls {
+    padding: 10px 14px;
+    background: var(--surface);
+    border-bottom: 1.5px solid var(--ink);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .tts-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11.5px;
+    flex-wrap: wrap;
+  }
+  .tts-row select, .drawer input[type="text"] {
+    border: 1.5px solid var(--ink);
+    border-radius: 5px;
+    padding: 5px 8px;
+    font-size: 12px;
+    background: #fff;
+  }
+  .vocab-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .vocab-item {
+    background: #fff;
+    border: 1.5px solid var(--ink);
+    border-radius: 7px;
+    padding: 8px 10px;
+    box-shadow: var(--shadow-sm);
+  }
+  .vocab-item-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .vocab-term { font-weight: 700; font-size: 14px; color: var(--ink); }
+  .vocab-qbadge {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    background: var(--amber);
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-weight: 700;
+  }
+  .vocab-note { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .drawer-foot {
+    padding: 10px 14px;
+    border-top: 2px solid var(--ink);
+    background: var(--surface);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  /* MODAL (RESULTS / CONFIRM) */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(21,23,30,0.62);
+    z-index: 160;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal-backdrop.show { display: flex; }
+  .modal-card {
+    background: var(--paper);
+    border: 2.5px solid var(--ink);
+    box-shadow: var(--shadow-lg);
+    border-radius: 10px;
+    width: min(640px, 100%);
+    max-height: 92vh;
+    overflow-y: auto;
+  }
+  .modal-head {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 13px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .modal-head h3 { margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 17px; }
+  .modal-body { padding: 18px; }
+  .result-hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 16px;
+  }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 130px);
+    gap: 10px;
+  }
+  .kpi-box {
+    background: #fff;
+    border: 1.5px solid var(--ink);
+    border-radius: 7px;
+    padding: 9px;
+    text-align: center;
+    box-shadow: var(--shadow-sm);
+  }
+  .kpi-box .big { font-family: 'JetBrains Mono', monospace; font-size: 20px; font-weight: 700; }
+  .kpi-box .lbl { font-size: 11px; color: var(--muted); font-weight: 600; }
+  .part-table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-bottom: 14px; }
+  .part-table th, .part-table td { border: 1.5px solid var(--ink); padding: 6px 8px; text-align: center; }
+  .part-table th { background: var(--ink); color: var(--paper); font-family: 'JetBrains Mono', monospace; font-size: 11px; }
+
+  /* SITE FOOTER */
+  .site-footer {
+    max-width: 1460px;
+    margin: 0 auto 24px;
+    padding: 0 18px;
+  }
+  .footer-inner {
+    border-top: 2px solid var(--ink);
+    padding-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+
+  /* TOAST */
+  #toast {
+    position: fixed;
+    bottom: 22px;
+    left: 50%;
+    transform: translateX(-50%) translateY(80px);
+    background: var(--ink);
+    color: var(--paper);
+    border: 2px solid var(--amber);
+    padding: 9px 16px;
+    border-radius: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    z-index: 200;
+    transition: transform 0.22s ease;
+    box-shadow: var(--shadow-md);
+    max-width: 92vw;
+    text-align: center;
+  }
+  #toast.show { transform: translateX(-50%) translateY(0); }
+
+  /* PRINT-ONLY CONTAINER */
+  #print-area { display: none; }
+
+  /* RESPONSIVE */
+  @media (max-width: 980px) {
+    .workspace { grid-template-columns: 1fr; gap: 14px; }
+    .resizer { display: none; }
+    .omr-panel { position: static; max-height: none; }
+    .opts-grid.short-opts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 560px) {
+    .opts-grid, .opts-grid.short-opts { grid-template-columns: 1fr; }
+    .hero-inner { padding: 10px 12px; }
+    .workspace, .instructions-bar, .site-footer { padding: 0 10px; }
+  }
+
+  /* PRINT STYLES (A4) */
+  @media print {
+    @page { size: A4; margin: 12mm 12mm 14mm 12mm; }
+    body { background: #fff !important; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+    .hero, .dossier-stripe, .instructions-bar, .workspace, .site-footer, .modal-backdrop, .drawer-backdrop, #sel-popup, #toast { display: none !important; }
+    #print-area { display: block !important; color: #15171E; font-family: 'Be Vietnam Pro', sans-serif; }
+    .p-stripe { height: 6px; background: linear-gradient(90deg,#FF5A36 0 25%,#F5B82E 25% 50%,#10B981 50% 75%,#2563EB 75% 100%); margin-bottom: 10px; }
+    .p-header { background: #15171E; color: #FFFDF7; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; border-radius: 4px; margin-bottom: 12px; }
+    .p-header h1 { margin: 0; font-size: 16px; font-family: 'Space Grotesk', sans-serif; }
+    .p-header .p-sub { font-size: 10px; color: #F5B82E; margin-top: 2px; }
+    .p-stamp { background: #10B981; color: #fff; padding: 5px 10px; font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 700; border: 1.5px solid #fff; }
+    .p-stamp.red { background: #FF5A36; }
+    .p-key-grid { width: 100%; border-collapse: collapse; margin-bottom: 12px; font-size: 9.5px; font-family: 'JetBrains Mono', monospace; }
+    .p-key-grid td { border: 1px solid #15171E; padding: 3px 4px; text-align: center; }
+    .p-key-grid td b { color: #065F46; }
+    .p-q { border: 1px solid #C9C3B6; border-radius: 4px; padding: 7px 10px; margin-bottom: 7px; page-break-inside: avoid; font-size: 10px; line-height: 1.42; }
+    .p-q .p-qstem { font-weight: 600; margin-bottom: 3px; }
+    .p-q .p-vi { color: #282888; font-style: italic; font-size: 9.2px; margin-bottom: 3px; }
+    .p-opts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 2px 10px; margin-bottom: 4px; font-size: 9.5px; }
+    .p-opts .ans-ok { background: #E6F8F1; border: 1px solid #10B981; font-weight: 700; color: #065F46; padding: 1px 4px; border-radius: 2px; }
+    .p-opts .ans-bad { background: #FEECEC; border: 1px solid #DC2626; color: #991B1B; padding: 1px 4px; border-radius: 2px; }
+    .p-exp { background: #F4F9F6; border-left: 3px solid #10B981; padding: 3px 7px; font-size: 9.1px; margin-bottom: 2px; }
+    .p-trap { color: #991B1B; background: #FFF3F2; border-left: 3px solid #DC2626; padding: 2px 7px; font-size: 8.9px; }
+    .p-extra { font-size: 8.7px; color: #4B5563; margin-top: 2px; }
+    .p-foot { border-top: 1px solid #15171E; margin-top: 14px; padding-top: 6px; font-size: 8.5px; color: #5C6274; display: flex; justify-content: space-between; }
+    .p-vocab-table { width: 100%; border-collapse: collapse; font-size: 10px; }
+    .p-vocab-table th, .p-vocab-table td { border: 1px solid #15171E; padding: 5px 8px; text-align: left; }
+    .p-vocab-table th { background: #15171E; color: #FFFDF7; }
+    .p-score-box { display: flex; gap: 16px; align-items: center; border: 1.5px solid #15171E; padding: 10px 14px; border-radius: 6px; margin-bottom: 12px; background: #FFFDF7; }
+  }
+</style>
+</head>
+<body class="mode-practice">
+  <div class="dossier-stripe"></div>
+
+  <!-- HERO HEADER (ENGLISH ONLY) -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-brand">
+        <span class="paper-code-badge">EXAM CODE: 003</span>
+        <div class="hero-titles">
+          <h1 class="hero-title">ENGLISH SYNONYMS PRACTICE — CODE 003</h1>
+          <div class="hero-sub">
+            <span>50 Multiple-Choice Questions · 5 Parts</span>
+            <span>·</span>
+            <span class="hero-slogan">Abhiuyen - Practice makes perfect</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-actions">
+        <div class="segmented" role="tablist" aria-label="Study mode">
+          <button class="seg-btn active" id="btn-mode-practice" onclick="setMode('practice')">Practice Mode</button>
+          <button class="seg-btn" id="btn-mode-test" onclick="setMode('test')">Test Mode</button>
+        </div>
+
+        <div class="segmented" role="tablist" aria-label="View layout">
+          <button class="seg-btn active" id="btn-view-full" onclick="setView('full')">Full Paper</button>
+          <button class="seg-btn" id="btn-view-focus" onclick="setView('focus')">Focus 1/1</button>
+        </div>
+
+        <div class="timer-chip" id="timer-chip">
+          <span id="timer-display">45:00</span>
+          <button class="mini-act" id="btn-timer-toggle" onclick="toggleTimer()" title="Start/Pause timer">Pause</button>
+        </div>
+
+        <button class="btn btn-dark only-practice" id="btn-global-vi" onclick="toggleGlobalVi()">VI: Off</button>
+        <button class="btn btn-amber" onclick="openVocabDrawer()">Vocab <span class="badge-count" id="vocab-count">0</span></button>
+        <button class="btn btn-emerald only-practice" onclick="printAnswerKey()">Answer Key PDF</button>
+        <button class="btn btn-coral only-test" onclick="promptSubmitTest()">Submit Test</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- INSTRUCTIONS STRIP (ENGLISH ONLY) -->
+  <section class="instructions-bar">
+    <div class="instructions-card">
+      <div class="instructions-text">
+        <strong>DIRECTIONS:</strong> Mark the letter <b>A, B, C, or D</b> to indicate the word(s) <b>CLOSEST in meaning</b> to the underlined word(s) in each question. Select any word to highlight in 5 colors, pronounce, or save to your Vocabulary Notebook.
+      </div>
+      <div class="candidate-strip">
+        <input class="cand-input" id="cand-name" type="text" placeholder="Full Name" />
+        <input class="cand-input" id="cand-class" type="text" placeholder="Class" style="width:90px;" />
+        <input class="cand-input" id="cand-id" type="text" placeholder="Candidate ID" style="width:110px;" />
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN SPLIT WORKSPACE -->
+  <main class="workspace" id="workspace">
+    <!-- LEFT: QUESTION PAPER -->
+    <section class="paper-panel" id="paper-panel">
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <div class="part-tabs" id="part-tabs">
+            <button class="chip active" data-part="all" onclick="setPart('all')">All (50)</button>
+            <button class="chip" data-part="Part 1" onclick="setPart('Part 1')">Part 1</button>
+            <button class="chip" data-part="Part 2" onclick="setPart('Part 2')">Part 2</button>
+            <button class="chip" data-part="Part 3" onclick="setPart('Part 3')">Part 3</button>
+            <button class="chip" data-part="Part 4" onclick="setPart('Part 4')">Part 4</button>
+            <button class="chip" data-part="Part 5" onclick="setPart('Part 5')">Part 5</button>
+          </div>
+          <div class="filter-tabs" id="filter-tabs">
+            <button class="chip active" data-filter="all" onclick="setFilter('all')">All</button>
+            <button class="chip" data-filter="unanswered" onclick="setFilter('unanswered')">Unanswered</button>
+            <button class="chip chip-wrong only-practice" data-filter="wrong" onclick="setFilter('wrong')">Wrong</button>
+            <button class="chip chip-ok only-practice" data-filter="correct" onclick="setFilter('correct')">Correct</button>
+            <button class="chip chip-flag" data-filter="flagged" onclick="setFilter('flagged')">Flagged</button>
+          </div>
+        </div>
+
+        <div class="toolbar-row">
+          <div class="hl-bar">
+            <span class="hl-label">Highlight:</span>
+            <button class="swatch active" data-hl="1" style="background:var(--hl-1)" title="Yellow" onclick="pickHlColor(1)"></button>
+            <button class="swatch" data-hl="2" style="background:var(--hl-2)" title="Mint" onclick="pickHlColor(2)"></button>
+            <button class="swatch" data-hl="3" style="background:var(--hl-3)" title="Sky" onclick="pickHlColor(3)"></button>
+            <button class="swatch" data-hl="4" style="background:var(--hl-4)" title="Coral" onclick="pickHlColor(4)"></button>
+            <button class="swatch" data-hl="5" style="background:var(--hl-5)" title="Lavender" onclick="pickHlColor(5)"></button>
+            <button class="tool-pill" id="btn-eraser" onclick="toggleEraser()" title="Click any single highlight to remove only that mark">Eraser</button>
+            <button class="tool-pill" onclick="clearAllHighlights()" title="Clear all highlights">Clear HL</button>
+          </div>
+          <div style="display:flex; gap:6px; align-items:center; flex-wrap:wrap;">
+            <label class="only-practice" style="font-size:11.5px; font-weight:600; display:inline-flex; align-items:center; gap:4px; cursor:pointer;">
+              <input type="checkbox" id="chk-auto-grade" checked onchange="state.autoGrade=this.checked; renderQuestions();" /> Instant Check
+            </label>
+            <button class="btn btn-sm btn-coral only-practice" onclick="reviewWrong()">Review Wrong</button>
+            <button class="btn btn-sm only-practice" onclick="resetPractice()">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="questions-container" id="questions-container"></div>
+
+      <div class="focus-nav" id="focus-nav">
+        <button class="btn" id="btn-prev" onclick="moveFocus(-1)">&larr; Previous</button>
+        <span style="font-family:'JetBrains Mono',monospace; font-size:12px; font-weight:700;" id="focus-counter">1 / 50</span>
+        <button class="btn btn-dark" id="btn-next" onclick="moveFocus(1)">Next &rarr;</button>
+      </div>
+
+      <div class="paper-footer-submit">
+        <div style="font-size:12.5px; font-weight:600;">Ready to finish? You can submit anytime — unanswered items will be scored as skipped.</div>
+        <button class="btn btn-coral" onclick="promptSubmitTest()">Submit Test (Paper End)</button>
+      </div>
+    </section>
+
+    <!-- RESIZER HANDLE -->
+    <div class="resizer" id="resizer" title="Drag to resize paper and OMR panel"></div>
+
+    <!-- RIGHT: OMR SHEET & STATUS DOCK -->
+    <aside class="omr-panel" id="omr-panel">
+      <div class="omr-head">
+        <span>OMR ANSWER SHEET (1–50)</span>
+        <span style="font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--amber);">CODE 003</span>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-cell">
+          <div class="stat-val c-blue" id="st-done">0/50</div>
+          <div class="stat-lbl">Answered</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-val c-ok" id="st-ok">0</div>
+          <div class="stat-lbl" id="lbl-ok">Correct</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-val c-bad" id="st-bad">0</div>
+          <div class="stat-lbl" id="lbl-bad">Wrong</div>
+        </div>
+        <div class="stat-cell">
+          <div class="stat-val" id="st-acc">0%</div>
+          <div class="stat-lbl" id="lbl-acc">Score</div>
+        </div>
+      </div>
+      <div class="omr-body">
+        <div class="omr-grid" id="omr-grid"></div>
+      </div>
+      <div class="omr-foot">
+        <div style="display:flex; gap:6px; justify-content:space-between; flex-wrap:wrap;" class="only-practice">
+          <button class="btn btn-sm btn-emerald" style="flex:1; justify-content:center;" onclick="printAnswerKey()">Answer Key PDF</button>
+          <button class="btn btn-sm btn-amber" style="flex:1; justify-content:center;" onclick="openVocabDrawer()">Vocab Drawer</button>
+        </div>
+        <button class="btn btn-coral only-test" style="width:100%; justify-content:center;" onclick="promptSubmitTest()">Submit Test (OMR)</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span><strong>Abhiuyen - Practice makes perfect</strong> · Exam Code 003 (English Synonyms)</span>
+      <span>&copy; 2026 MS. UYEN English · All Rights Reserved · Không sao chép và phân phối thương mại trái phép</span>
+    </div>
+  </footer>
+
+  <!-- FLOATING SELECTION POPUP -->
+  <div id="sel-popup">
+    <button class="sw-pop" style="background:var(--hl-1)" title="Highlight Yellow" onmousedown="applySelectionHighlight(event,1)"></button>
+    <button class="sw-pop" style="background:var(--hl-2)" title="Highlight Mint" onmousedown="applySelectionHighlight(event,2)"></button>
+    <button class="sw-pop" style="background:var(--hl-3)" title="Highlight Sky" onmousedown="applySelectionHighlight(event,3)"></button>
+    <button class="sw-pop" style="background:var(--hl-4)" title="Highlight Coral" onmousedown="applySelectionHighlight(event,4)"></button>
+    <button class="sw-pop" style="background:var(--hl-5)" title="Highlight Lavender" onmousedown="applySelectionHighlight(event,5)"></button>
+    <button class="pop-btn" onmousedown="speakSelectedText(event)">Speak</button>
+    <button class="pop-btn" onmousedown="saveSelectedVocab(event)">+ Vocab</button>
+  </div>
+
+  <!-- VOCAB NOTEBOOK DRAWER -->
+  <div class="drawer-backdrop" id="vocab-drawer" onclick="if(event.target===this) closeVocabDrawer()">
+    <div class="drawer">
+      <div class="drawer-head">
+        <h3>Vocabulary Notebook — Code 003</h3>
+        <button class="btn btn-sm btn-dark" onclick="closeVocabDrawer()">Close</button>
+      </div>
+      <div class="drawer-controls">
+        <div style="display:flex; gap:6px;">
+          <input type="text" id="vocab-add-term" placeholder="Word or phrase..." style="flex:1;" />
+          <input type="text" id="vocab-add-note" placeholder="Vietnamese meaning..." style="flex:1;" />
+          <button class="btn btn-sm btn-coral" onclick="manualAddVocab()">Add</button>
+        </div>
+        <input type="text" id="vocab-search" placeholder="Search saved vocabulary..." oninput="renderVocabList()" style="width:100%;" />
+        <div class="tts-row">
+          <label for="tts-voice"><strong>Voice:</strong></label>
+          <select id="tts-voice" style="flex:1; max-width:210px;" onchange="saveTtsPrefs()"></select>
+          <label for="tts-rate"><strong>Rate:</strong> <span id="tts-rate-val">0.95x</span></label>
+          <input type="range" id="tts-rate" min="0.6" max="1.3" step="0.05" value="0.95" oninput="updateTtsRate(this.value)" style="width:76px;" />
+        </div>
+      </div>
+      <div class="vocab-list" id="vocab-list"></div>
+      <div class="drawer-foot">
+        <button class="btn btn-sm" onclick="exportVocabTxt()">Export .TXT</button>
+        <button class="btn btn-sm" onclick="exportVocabCsv()">Export .CSV</button>
+        <button class="btn btn-sm btn-emerald" onclick="printVocabPdf()">Export Vocab PDF</button>
+        <button class="btn btn-sm" style="margin-left:auto; color:var(--danger);" onclick="clearVocab()">Clear All</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONFIRM SUBMIT MODAL -->
+  <div class="modal-backdrop" id="confirm-modal" onclick="if(event.target===this) closeModal('confirm-modal')">
+    <div class="modal-card" style="width:min(440px,100%);">
+      <div class="modal-head">
+        <h3>Confirm Test Submission</h3>
+        <button class="btn btn-sm btn-dark" onclick="closeModal('confirm-modal')">Cancel</button>
+      </div>
+      <div class="modal-body">
+        <p id="confirm-msg" style="margin-top:0; font-size:14px;"></p>
+        <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:16px;">
+          <button class="btn" onclick="closeModal('confirm-modal')">Keep Working</button>
+          <button class="btn btn-coral" onclick="finalizeTestSubmission()">Submit Now</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESULTS MODAL -->
+  <div class="modal-backdrop" id="result-modal" onclick="if(event.target===this) closeModal('result-modal')">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Submission Report — Exam Code 003</h3>
+        <button class="btn btn-sm btn-dark" onclick="closeModal('result-modal')">Close</button>
+      </div>
+      <div class="modal-body" id="result-body"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div id="toast"></div>
+
+  <!-- DEDICATED PRINT AREA -->
+  <div id="print-area"></div>
+
+<script>
+const VOCAB_STORAGE_KEY = 'eng12_synonyms_003_vocab_v1';
+const SPLIT_STORAGE_KEY = 'eng12_synonyms_003_split_ratio_v1';
+const TTS_PREFS_KEY = 'eng12_synonyms_003_tts_prefs_v1';
+
+const QUESTIONS = [
+  {
+    "id": 1,
+    "section": "Part 1",
+    "pid": null,
+    "ans": 3,
+    "stem": "His new yacht is certainly an <u class=\"target-ul\">ostentatious</u> display of his wealth.",
+    "viStem": "Chiếc du thuyền mới của anh ấy chắc chắn là một cách phô bày sự giàu có đầy <u class=\"vi-ul\">phô trương / khoe khoang</u>.",
+    "opts": [
+      "large",
+      "ossified",
+      "expensive",
+      "showy"
+    ],
+    "viOpts": [
+      "to lớn, rộng lớn",
+      "hóa xương, cứng nhắc/lỗi thời",
+      "đắt đỏ",
+      "lòe loẹt, phô trương"
+    ],
+    "exp": "ostentatious (adj: phô trương, thích khoe mẽ để gây chú ý) ≈ showy (phô trương, lòe loẹt).",
+    "trap": "Bẫy ngữ nghĩa gần với ngữ cảnh: 'yacht' gợi ý 'large' (lớn) hoặc 'expensive' (đắt), nhưng 'ostentatious display' nhấn mạnh thái độ khoe khoang (= showy). 'ossified' chỉ là bẫy âm đầu 'os-'.",
+    "colloc": [
+      [
+        "an ostentatious display of wealth",
+        "sự phô bày giàu có khoe khoang"
+      ],
+      [
+        "ostentatious lifestyle",
+        "lối sống xa hoa phô trương"
+      ]
+    ],
+    "vocab": [
+      [
+        "yacht (n)",
+        "du thuyền"
+      ],
+      [
+        "ostentatious (adj)",
+        "phô trương, khoe mẽ"
+      ],
+      [
+        "ossified (adj)",
+        "cứng nhắc, hóa thạch"
+      ],
+      [
+        "showy (adj)",
+        "lòe loẹt, phô trương"
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "section": "Part 1",
+    "pid": null,
+    "ans": 3,
+    "stem": "His <u class=\"target-ul\">involuntary</u> reflexes betrayed his feelings.",
+    "viStem": "Những phản xạ <u class=\"vi-ul\">vô thức / không tự chủ</u> của anh ấy đã làm lộ cảm xúc thật của mình.",
+    "opts": [
+      "unnecessary",
+      "unreasonable",
+      "unbelievable",
+      "automatic"
+    ],
+    "viOpts": [
+      "không cần thiết",
+      "vô lý, thiếu hợp lý",
+      "khó tin",
+      "tự động, vô thức"
+    ],
+    "exp": "involuntary (adj: xảy ra ngoài ý muốn, không tự chủ được) ≈ automatic (tự động, theo phản xạ).",
+    "trap": "Bẫy tiền tố 'un-' / 'in-': cả 3 đáp án A, B, C đều bắt đầu bằng 'un-' nên dễ chọn nhầm theo hình thức phủ định. Trong cụm 'involuntary reflexes' (phản xạ không điều kiện), nghĩa tương đương là 'automatic'.",
+    "colloc": [
+      [
+        "involuntary reflex / movement",
+        "phản xạ / cử động không tự chủ"
+      ],
+      [
+        "betray one's feelings",
+        "để lộ cảm xúc thật"
+      ]
+    ],
+    "vocab": [
+      [
+        "involuntary (adj)",
+        "vô thức, không cố ý"
+      ],
+      [
+        "reflex (n)",
+        "phản xạ"
+      ],
+      [
+        "betray (v)",
+        "làm lộ, phản bội"
+      ],
+      [
+        "automatic (adj)",
+        "tự động"
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "section": "Part 1",
+    "pid": null,
+    "ans": 2,
+    "stem": "We had to list the <u class=\"target-ul\">chronology</u> of events in World War II on our test.",
+    "viStem": "Chúng tôi phải liệt kê <u class=\"vi-ul\">trình tự thời gian</u> của các sự kiện trong Thế chiến thứ II trong bài kiểm tra.",
+    "opts": [
+      "catastrophe",
+      "discrepancy",
+      "time sequence",
+      "disaster"
+    ],
+    "viOpts": [
+      "thảm họa lớn",
+      "sự khác biệt, mâu thuẫn",
+      "trình tự thời gian",
+      "tai họa, thảm họa"
+    ],
+    "exp": "chronology (n: niên biểu, sự sắp xếp theo thứ tự thời gian; gốc từ 'chron-' = time) ≈ time sequence (trình tự thời gian).",
+    "trap": "Từ 'World War II' dễ kéo học sinh chọn A ('catastrophe') hoặc D ('disaster'), hơn nữa A và D đồng nghĩa với nhau nên có thể loại trừ ngay!",
+    "colloc": [
+      [
+        "a chronology of events",
+        "trình tự thời gian các sự kiện"
+      ],
+      [
+        "in chronological order",
+        "theo thứ tự thời gian"
+      ]
+    ],
+    "vocab": [
+      [
+        "chronology (n)",
+        "niên biểu, trình tự thời gian"
+      ],
+      [
+        "discrepancy (n)",
+        "sự sai lệch, khác biệt"
+      ],
+      [
+        "catastrophe (n)",
+        "thảm họa"
+      ],
+      [
+        "sequence (n)",
+        "chuỗi, trình tự"
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "section": "Part 1",
+    "pid": null,
+    "ans": 2,
+    "stem": "Please stop making that noise! It really <u class=\"target-ul\">gets on my nerves</u>.",
+    "viStem": "Làm ơn đừng gây ra tiếng ồn đó nữa! Nó thực sự <u class=\"vi-ul\">làm tôi bực mình / phát cáu</u>.",
+    "opts": [
+      "cheers me up",
+      "wakes me up",
+      "annoys me",
+      "amuses me"
+    ],
+    "viOpts": [
+      "làm tôi vui lên",
+      "đánh thức tôi dậy",
+      "làm tôi bực mình, khó chịu",
+      "làm tôi thích thú/buồn cười"
+    ],
+    "exp": "get on someone's nerves (idiom: chọc tức, làm ai rất khó chịu) ≈ annoys me (làm tôi khó chịu).",
+    "trap": "Đừng nhầm với 'nerve' mang nghĩa tích cực ('have the nerve' = gan dạ). Câu mệnh lệnh 'Please stop making that noise!' cho thấy sắc thái tiêu cực rõ rệt.",
+    "colloc": [
+      [
+        "get on one's nerves",
+        "làm ai phát bực"
+      ],
+      [
+        "cheer someone up",
+        "cổ vũ, làm ai vui lên"
+      ]
+    ],
+    "vocab": [
+      [
+        "nerve (n)",
+        "dây thần kinh; sự táo bạo"
+      ],
+      [
+        "annoy (v)",
+        "làm phiền, chọc tức"
+      ],
+      [
+        "amuse (v)",
+        "làm vui, giải trí"
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "section": "Part 1",
+    "pid": null,
+    "ans": 3,
+    "stem": "The recent medical breakthrough was the <u class=\"target-ul\">culmination</u> of many long years of experimentation.",
+    "viStem": "Bước đột phá y học gần đây là <u class=\"vi-ul\">đỉnh cao / kết quả cao nhất</u> của nhiều năm dài thí nghiệm.",
+    "opts": [
+      "cultivation",
+      "abyss",
+      "result",
+      "climax"
+    ],
+    "viOpts": [
+      "sự canh tác, trau dồi",
+      "vực thẳm (nghĩa ngược)",
+      "kết quả (chưa đủ sắc thái)",
+      "đỉnh cao, cực điểm"
+    ],
+    "exp": "culmination (n: đỉnh cao, điểm cao nhất đạt được sau quá trình dài) ≈ climax (cực điểm, đỉnh điểm). [Hiệu đính đề gốc: file PDF gốc gạch chân nhầm từ 'breakthrough' thay vì 'culmination'; phương án A 'cultivation' là bẫy chính tả của 'culmination' và D 'climax' mới là từ đồng nghĩa chuẩn.]",
+    "trap": "Cẩn thận 2 bẫy: (1) 'cultivation' nhìn giống 'culmination' nhưng khác nghĩa hoàn toàn; (2) 'result' quá chung chung so với sắc thái tột đỉnh của 'culmination' (= climax).",
+    "colloc": [
+      [
+        "the culmination of sth",
+        "đỉnh cao/thành quả tột bậc của điều gì"
+      ],
+      [
+        "a medical breakthrough",
+        "bước đột phá y học"
+      ]
+    ],
+    "vocab": [
+      [
+        "culmination (n)",
+        "đỉnh cao, cực điểm"
+      ],
+      [
+        "climax (n)",
+        "cao trào, đỉnh điểm"
+      ],
+      [
+        "cultivation (n)",
+        "sự trồng trọt, bồi dưỡng"
+      ],
+      [
+        "abyss (n)",
+        "vực sâu thăm thẳm"
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "section": "Part 1",
+    "pid": null,
+    "ans": 0,
+    "stem": "The way the care-taker treated those little children was <u class=\"target-ul\">deplorable</u>. She must be punished for what she did.",
+    "viStem": "Cách người bảo mẫu đối xử với những đứa trẻ nhỏ đó thật <u class=\"vi-ul\">tồi tệ / đáng lên án</u>. Bà ta phải bị trừng phạt vì những gì đã làm.",
+    "opts": [
+      "unacceptable",
+      "satisfactory",
+      "respectable",
+      "mischievous"
+    ],
+    "viOpts": [
+      "không thể chấp nhận được",
+      "thỏa đáng, đạt yêu cầu",
+      "đáng kính trọng",
+      "tinh nghịch, nghịch ngợm"
+    ],
+    "exp": "deplorable (adj: rất tồi tệ, đáng bị lên án/chỉ trích) ≈ unacceptable (không thể chấp nhận được). [Ghi chú: đề gốc viết 'care-taker' có gạch nối, nay thường viết liền là 'caretaker'.]",
+    "trap": "'mischievous' cũng mang sắc thái tiêu cực nhưng chỉ dùng cho trẻ con tinh nghịch hoặc trò đùa quậy phá nhẹ, không đủ nặng như 'must be punished'.",
+    "colloc": [
+      [
+        "deplorable conditions / behavior",
+        "điều kiện / hành vi tồi tệ đáng lên án"
+      ],
+      [
+        "be punished for sth",
+        "bị phạt vì điều gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "deplorable (adj)",
+        "tồi tệ, đáng trách"
+      ],
+      [
+        "unacceptable (adj)",
+        "không thể chấp nhận"
+      ],
+      [
+        "mischievous (adj)",
+        "tinh nghịch, ranh mãnh"
+      ],
+      [
+        "respectable (adj)",
+        "đáng kính"
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "section": "Part 1",
+    "pid": null,
+    "ans": 1,
+    "stem": "When the protestor entered the meeting clad only in a beach towel, the audience was <u class=\"target-ul\">dumbfounded</u>.",
+    "viStem": "Khi người biểu tình bước vào cuộc họp chỉ quấn mỗi chiếc khăn tắm biển, khán giả đã <u class=\"vi-ul\">chết lặng / không nói nên lời</u>.",
+    "opts": [
+      "content",
+      "speechless",
+      "applauding",
+      "excited"
+    ],
+    "viOpts": [
+      "hài lòng, mãn nguyện",
+      "câm nín, không thốt nên lời",
+      "vỗ tay tán thưởng",
+      "hào hứng, phấn khích"
+    ],
+    "exp": "dumbfounded (adj: sững sờ đến mức không nói được lời nào; nhớ từ gốc 'dumb' = không nói được) ≈ speechless (không nói nên lời). [Hiệu đính đề gốc: 'beach tower' → 'beach towel' (khăn tắm biển).]",
+    "trap": "Không nhầm sự sững sờ sốc nặng ('dumbfounded') với sự hào hứng vui vẻ ('excited') hay hài lòng ('content').",
+    "colloc": [
+      [
+        "be clad in sth",
+        "ăn mặc / khoác trên người thứ gì"
+      ],
+      [
+        "be left dumbfounded / speechless",
+        "sững sờ không nói nên lời"
+      ]
+    ],
+    "vocab": [
+      [
+        "dumbfounded (adj)",
+        "sững sờ, câm nín"
+      ],
+      [
+        "protestor (n)",
+        "người biểu tình"
+      ],
+      [
+        "clad (adj)",
+        "mặc đồ, phủ"
+      ],
+      [
+        "speechless (adj)",
+        "không nói nên lời"
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "section": "Part 1",
+    "pid": null,
+    "ans": 3,
+    "stem": "My father <u class=\"target-ul\">hit the roof</u> when he found out that I’d damaged the car.",
+    "viStem": "Bố tôi đã <u class=\"vi-ul\">nổi trận lôi đình</u> khi phát hiện ra tôi đã làm hỏng chiếc xe hơi.",
+    "opts": [
+      "was over the moon",
+      "went with the flow",
+      "kept his shirt on",
+      "burst with anger"
+    ],
+    "viOpts": [
+      "vui sướng tột độ",
+      "thuận theo tự nhiên / đám đông",
+      "giữ bình tĩnh",
+      "nổi cơn thịnh nộ"
+    ],
+    "exp": "hit the roof (idiom: tức giận điên lên, như nhảy chạm trần nhà) ≈ burst with anger (bùng nổ cơn giận).",
+    "trap": "Tránh nhầm với 'be over the moon' (nghĩa: cực kỳ sung sướng) vì cũng chứa từ chỉ vị trí trên cao ('roof' vs 'moon'), hoặc 'kept his shirt on' (giữ bình tĩnh — trái nghĩa!).",
+    "colloc": [
+      [
+        "hit the roof / ceiling",
+        "nổi giận đùng đùng"
+      ],
+      [
+        "keep one's shirt on",
+        "bình tĩnh lại (trái nghĩa)"
+      ],
+      [
+        "be over the moon",
+        "vui như mở cờ trong bụng"
+      ]
+    ],
+    "vocab": [
+      [
+        "burst (v)",
+        "bùng nổ, vỡ òa"
+      ],
+      [
+        "anger (n)",
+        "cơn giận"
+      ],
+      [
+        "damage (v)",
+        "làm hư hại"
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "section": "Part 1",
+    "pid": null,
+    "ans": 3,
+    "stem": "The government decided to <u class=\"target-ul\">pull down</u> the old building after asking for the ideas from the local residents.",
+    "viStem": "Chính quyền đã quyết định <u class=\"vi-ul\">phá dỡ</u> tòa nhà cũ sau khi lấy ý kiến từ người dân địa phương.",
+    "opts": [
+      "purchase",
+      "maintain",
+      "renovate",
+      "demolish"
+    ],
+    "viOpts": [
+      "mua lại",
+      "duy trì, bảo dưỡng",
+      "cải tạo, nâng cấp",
+      "phá hủy, dỡ bỏ"
+    ],
+    "exp": "pull down (phrasal verb: đánh sập, phá dỡ tòa nhà) ≈ demolish (phá hủy, san bằng). [Hiệu đính đề gốc: 'adter' → 'after'; 'local resident' → 'local residents'.]",
+    "trap": "'renovate' (tu sửa lại cho mới) là bẫy cực hay gặp khi đi với 'old building'. Nhưng 'pull down' mang nghĩa dỡ bỏ hoàn toàn (= knock down / demolish).",
+    "colloc": [
+      [
+        "pull down / knock down a building",
+        "phá dỡ một tòa nhà"
+      ],
+      [
+        "local residents",
+        "cư dân địa phương"
+      ]
+    ],
+    "vocab": [
+      [
+        "demolish (v)",
+        "phá dỡ, san phẳng"
+      ],
+      [
+        "renovate (v)",
+        "cải tạo, trùng tu"
+      ],
+      [
+        "maintain (v)",
+        "bảo trì, duy trì"
+      ],
+      [
+        "purchase (v)",
+        "mua"
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "section": "Part 1",
+    "pid": null,
+    "ans": 3,
+    "stem": "I could see the finish line and thought I was <u class=\"target-ul\">home and dry</u>.",
+    "viStem": "Tôi đã nhìn thấy vạch đích và nghĩ rằng mình <u class=\"vi-ul\">đã chắc chắn thành công / an toàn về đích</u>.",
+    "opts": [
+      "unsuccessful",
+      "hopeless",
+      "hopeful",
+      "successful"
+    ],
+    "viOpts": [
+      "thất bại, không thành công",
+      "vô vọng",
+      "đầy hy vọng",
+      "thành công, thắng lợi"
+    ],
+    "exp": "home and dry (idiom Anh–Anh: đã vượt qua khó khăn và cầm chắc chiến thắng/thành công) ≈ successful.",
+    "trap": "Đừng chọn C ('hopeful' — chỉ mới 'hy vọng' chứ chưa chắc thắng). Khi đã 'see the finish line', người nói đinh ninh mình đã đạt được kết quả trọn vẹn ('successful').",
+    "colloc": [
+      [
+        "be home and dry",
+        "nắm chắc phần thắng / an toàn qua khỏi"
+      ],
+      [
+        "finish line",
+        "vạch đích"
+      ]
+    ],
+    "vocab": [
+      [
+        "successful (adj)",
+        "thành công"
+      ],
+      [
+        "hopeful (adj)",
+        "đầy hy vọng"
+      ],
+      [
+        "hopeless (adj)",
+        "vô vọng"
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "section": "Part 2",
+    "pid": null,
+    "ans": 3,
+    "stem": "I can't believe what a <u class=\"target-ul\">narrow escape</u> it was when the car went off the road and passed within a few feet of us.",
+    "viStem": "Tôi không thể tin được đó là một <u class=\"vi-ul\">pha thoát hiểm trong gang tấc</u> khi chiếc xe lao ra khỏi đường và sượt qua cách chúng tôi chỉ vài foot.",
+    "opts": [
+      "takeaway",
+      "first-rate",
+      "lost cause",
+      "close call"
+    ],
+    "viOpts": [
+      "đồ ăn mang đi",
+      "hạng nhất, xuất sắc",
+      "việc vô vọng, nắm chắc thất bại",
+      "tình huống suýt chết / thoát trong gang tấc"
+    ],
+    "exp": "narrow escape (collocation: sự thoát chết/thoát nạn trong gang tấc) ≈ close call (pha hú vía, thoát hiểm sát sạt).",
+    "trap": "Học sinh hay hiểu 'call' chỉ là cuộc gọi; nhưng thành ngữ 'close call' (= close shave / narrow escape) dùng cho khoảnh khắc suýt gặp tai nạn.",
+    "colloc": [
+      [
+        "a narrow escape / close call",
+        "pha thoát nạn trong gang tấc"
+      ],
+      [
+        "go off the road",
+        "lao khỏi mặt đường"
+      ]
+    ],
+    "vocab": [
+      [
+        "narrow escape (n phr)",
+        "sự thoát hiểm sát nút"
+      ],
+      [
+        "close call (n phr)",
+        "tình huống suýt gặp nguy"
+      ],
+      [
+        "lost cause (n phr)",
+        "trường hợp vô phương cứu chữa"
+      ],
+      [
+        "first-rate (adj)",
+        "hạng nhất"
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "section": "Part 2",
+    "pid": null,
+    "ans": 0,
+    "stem": "S. Mayo Hospital in New Orleans was so named in recognition of Dr. Mayo’s <u class=\"target-ul\">outstanding</u> humanitarianism.",
+    "viStem": "Bệnh viện S. Mayo ở New Orleans được đặt tên như vậy để ghi nhận tinh thần nhân đạo <u class=\"vi-ul\">xuất sắc / kiệt xuất</u> của Bác sĩ Mayo.",
+    "opts": [
+      "remarkable",
+      "widespread",
+      "charitable",
+      "popular"
+    ],
+    "viOpts": [
+      "đáng chú ý, xuất sắc",
+      "lan rộng, phổ biến",
+      "nhân từ, từ thiện",
+      "phổ biến, được yêu thích"
+    ],
+    "exp": "outstanding (adj: nổi bật, xuất sắc vượt trội) ≈ remarkable (đáng chú ý, phi thường).",
+    "trap": "Bẫy ngữ cảnh cực gắt: 'humanitarianism' (chủ nghĩa nhân đạo) làm nhiều bạn nhầm sang C ('charitable' — nhân từ/từ thiện). Nhưng từ gạch chân là 'outstanding' = nổi bật, xuất sắc (= remarkable)!",
+    "colloc": [
+      [
+        "in recognition of sth",
+        "để ghi nhận/tôn vinh điều gì"
+      ],
+      [
+        "outstanding achievement / contribution",
+        "thành tựu / đóng góp xuất sắc"
+      ]
+    ],
+    "vocab": [
+      [
+        "outstanding (adj)",
+        "nổi bật, kiệt xuất"
+      ],
+      [
+        "humanitarianism (n)",
+        "tinh thần nhân đạo"
+      ],
+      [
+        "remarkable (adj)",
+        "đáng chú ý, xuất sắc"
+      ],
+      [
+        "charitable (adj)",
+        "từ thiện, nhân hậu"
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "section": "Part 2",
+    "pid": null,
+    "ans": 3,
+    "stem": "TV commercials that sell household products have often been accused of <u class=\"target-ul\">reinforcing</u> stereotypes of societal roles.",
+    "viStem": "Các quảng cáo truyền hình bán sản phẩm gia dụng thường bị cáo buộc là <u class=\"vi-ul\">củng cố / làm sâu sắc thêm</u> các định kiến về vai trò xã hội.",
+    "opts": [
+      "contrasting",
+      "exposing",
+      "modifying",
+      "strengthening"
+    ],
+    "viOpts": [
+      "đối chiếu, tương phản",
+      "vạch trần, phơi bày",
+      "sửa đổi, điều chỉnh",
+      "tăng cường, củng cố"
+    ],
+    "exp": "reinforce (v: củng cố, tăng cường sức mạnh/niềm tin/định kiến) ≈ strengthen (làm mạnh thêm, củng cố).",
+    "trap": "Cẩn thận với C ('modifying' = thay đổi/điều chỉnh — không mang nghĩa làm mạnh thêm). Nhớ gốc 'force' = lực → 'reinforce' = thêm lực (= strengthen).",
+    "colloc": [
+      [
+        "be accused of doing sth",
+        "bị buộc tội làm gì"
+      ],
+      [
+        "reinforce stereotypes",
+        "củng cố định kiến"
+      ]
+    ],
+    "vocab": [
+      [
+        "reinforce (v)",
+        "củng cố, tăng cường"
+      ],
+      [
+        "stereotype (n)",
+        "định kiến, khuôn mẫu"
+      ],
+      [
+        "commercial (n)",
+        "mẫu quảng cáo"
+      ],
+      [
+        "modify (v)",
+        "chỉnh sửa"
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "section": "Part 2",
+    "pid": null,
+    "ans": 3,
+    "stem": "The team wasn’t playing well, so the coach <u class=\"target-ul\">took the bull by the horns</u> and sacked several senior players.",
+    "viStem": "Đội bóng chơi không tốt, nên huấn luyện viên đã <u class=\"vi-ul\">dũng cảm đương đầu / quyết định táo bạo</u> và sa thải một số cầu thủ kỳ cựu.",
+    "opts": [
+      "made a final decision",
+      "made the right decision",
+      "made the wrong decision",
+      "made a bold decision"
+    ],
+    "viOpts": [
+      "đưa ra quyết định cuối cùng",
+      "đưa ra quyết định đúng đắn",
+      "đưa ra quyết định sai lầm",
+      "đưa ra quyết định táo bạo, dũng cảm"
+    ],
+    "exp": "take the bull by the horns (idiom: nắm sừng bò tót = mạnh dạn, dũng cảm đối mặt khó khăn để giải quyết) ≈ made a bold decision (đưa ra quyết định táo bạo).",
+    "trap": "Đừng tự suy diễn việc sa thải là 'right' (đúng) hay 'wrong' (sai) hay 'final' (cuối cùng). Cốt lõi của thành ngữ là sự dũng cảm, quyết đoán trước rủi ro ('bold').",
+    "colloc": [
+      [
+        "take the bull by the horns",
+        "mạnh dạn đương đầu với khó khăn"
+      ],
+      [
+        "sack a player / employee",
+        "sa thải cầu thủ / nhân viên"
+      ]
+    ],
+    "vocab": [
+      [
+        "bold (adj)",
+        "táo bạo, dũng cảm"
+      ],
+      [
+        "sack (v)",
+        "sa thải (= fire)"
+      ],
+      [
+        "senior (adj)",
+        "kỳ cựu, cấp cao"
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "section": "Part 2",
+    "pid": null,
+    "ans": 1,
+    "stem": "A living cell is a <u class=\"target-ul\">marvel</u> of detailed and complex structure.",
+    "viStem": "Một tế bào sống là một <u class=\"vi-ul\">kỳ quan / điều kỳ diệu</u> về cấu trúc chi tiết và phức tạp.",
+    "opts": [
+      "invention",
+      "wonder",
+      "magnification",
+      "swiftness"
+    ],
+    "viOpts": [
+      "phát minh",
+      "kỳ quan, điều kỳ diệu",
+      "sự phóng đại",
+      "sự nhanh nhẹn"
+    ],
+    "exp": "marvel (n: kỳ quan, điều phi thường khiến ta kinh ngạc) ≈ wonder (kỳ quan, điều kỳ diệu).",
+    "trap": "'invention' (phát minh) chỉ thứ do con người tạo ra, còn 'living cell' là tạo vật tự nhiên kỳ diệu (= wonder). 'magnification' là bẫy chủ đề kính hiển vi/tế bào.",
+    "colloc": [
+      [
+        "a marvel of nature / science",
+        "kỳ quan của thiên nhiên / khoa học"
+      ],
+      [
+        "marvel at sth",
+        "kinh ngạc trước điều gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "marvel (n)",
+        "điều kỳ diệu, kỳ quan"
+      ],
+      [
+        "wonder (n)",
+        "kỳ quan"
+      ],
+      [
+        "magnification (n)",
+        "sự phóng đại"
+      ],
+      [
+        "swiftness (n)",
+        "sự nhanh chóng"
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "section": "Part 2",
+    "pid": null,
+    "ans": 3,
+    "stem": "The children were <u class=\"target-ul\">full of beans</u> today, looking forward to their field trip.",
+    "viStem": "Bọn trẻ hôm nay <u class=\"vi-ul\">đầy sức sống và phấn khởi</u>, rất mong chờ chuyến đi thực tế.",
+    "opts": [
+      "hyperactive",
+      "melancholy",
+      "eating a lot",
+      "lively and in high spirits"
+    ],
+    "viOpts": [
+      "tăng động (sắc thái tiêu cực/y học)",
+      "u sầu, buồn bã",
+      "ăn rất nhiều (nghĩa đen)",
+      "hoạt bát và phấn khởi, đầy năng lượng"
+    ],
+    "exp": "full of beans (idiom: tràn đầy năng lượng, vui vẻ, phấn khởi) ≈ lively and in high spirits.",
+    "trap": "2 bẫy điển hình: (1) dịch nghĩa đen 'beans' thành 'eating a lot'; (2) 'hyperactive' mang nghĩa hiếu động thái quá/tiêu cực, không khớp cảm xúc háo hức tích cực đi tham quan.",
+    "colloc": [
+      [
+        "be full of beans",
+        "tràn đầy năng lượng và tinh thần phấn chấn"
+      ],
+      [
+        "in high spirits",
+        "vui vẻ, hứng khởi"
+      ]
+    ],
+    "vocab": [
+      [
+        "melancholy (adj)",
+        "u sầu, ủ rũ"
+      ],
+      [
+        "hyperactive (adj)",
+        "tăng động quá mức"
+      ],
+      [
+        "field trip (n)",
+        "chuyến đi thực tế"
+      ],
+      [
+        "lively (adj)",
+        "sôi nổi, hoạt bát"
+      ]
+    ]
+  },
+  {
+    "id": 17,
+    "section": "Part 2",
+    "pid": null,
+    "ans": 2,
+    "stem": "English language <u class=\"target-ul\">proficiency</u> requirements for undergraduate courses are considerably demanding.",
+    "viStem": "Các yêu cầu về <u class=\"vi-ul\">năng lực / trình độ thành thạo</u> tiếng Anh cho các khóa học đại học khá khắt khe.",
+    "opts": [
+      "fitness",
+      "applicability",
+      "competence",
+      "understanding"
+    ],
+    "viOpts": [
+      "thể lực, sự phù hợp",
+      "tính ứng dụng",
+      "năng lực, trình độ thành thạo",
+      "sự hiểu biết"
+    ],
+    "exp": "proficiency (n: sự thành thạo, năng lực cao trong kỹ năng/ngôn ngữ) ≈ competence (năng lực, khả năng đáp ứng tốt).",
+    "trap": "D ('understanding') chỉ nói về việc hiểu (thụ động), chưa bao hàm đủ 4 kỹ năng nghe-nói-đọc-viết như 'proficiency' (= competence).",
+    "colloc": [
+      [
+        "language proficiency",
+        "trình độ thành thạo ngoại ngữ"
+      ],
+      [
+        "undergraduate course",
+        "khóa học bậc đại học"
+      ]
+    ],
+    "vocab": [
+      [
+        "proficiency (n)",
+        "sự thành thạo"
+      ],
+      [
+        "competence (n)",
+        "năng lực chuyên môn"
+      ],
+      [
+        "applicability (n)",
+        "khả năng áp dụng"
+      ],
+      [
+        "demanding (adj)",
+        "đòi hỏi cao"
+      ]
+    ]
+  },
+  {
+    "id": 18,
+    "section": "Part 2",
+    "pid": null,
+    "ans": 2,
+    "stem": "“It’s no use talking to me about metaphysics. It’s <u class=\"target-ul\">a closed book to me</u>.”",
+    "viStem": "“Chẳng ích gì khi nói với tôi về siêu hình học đâu. Đó là <u class=\"vi-ul\">một môn học mà tôi chẳng hiểu gì cả</u>.”",
+    "opts": [
+      "a book that is never opened",
+      "an object that I really love",
+      "a subject that I don’t understand",
+      "a theme that I like to discuss"
+    ],
+    "viOpts": [
+      "cuốn sách không bao giờ được mở",
+      "một đồ vật tôi rất yêu thích",
+      "một chủ đề/môn học mà tôi không hiểu",
+      "một đề tài tôi thích thảo luận"
+    ],
+    "exp": "a closed book to someone (idiom: lĩnh vực/vấn đề hoàn toàn xa lạ, không hiểu gì về nó) ≈ a subject that I don't understand.",
+    "trap": "Bẫy dịch nghĩa đen của thành ngữ: phương án A giữ nguyên từ 'book' + 'never opened' để đánh lừa thí sinh đọc vội.",
+    "colloc": [
+      [
+        "It's no use + V-ing",
+        "thật vô ích khi làm gì"
+      ],
+      [
+        "be a closed book to sb",
+        "là điều bí ẩn/mù tịt với ai"
+      ]
+    ],
+    "vocab": [
+      [
+        "metaphysics (n)",
+        "siêu hình học"
+      ],
+      [
+        "theme (n)",
+        "chủ đề, đề tài"
+      ]
+    ]
+  },
+  {
+    "id": 19,
+    "section": "Part 2",
+    "pid": null,
+    "ans": 1,
+    "stem": "She is always <u class=\"target-ul\">diplomatic</u> when she deals with angry students.",
+    "viStem": "Cô ấy luôn <u class=\"vi-ul\">khéo léo / tế nhị</u> khi xử lý các học sinh đang tức giận.",
+    "opts": [
+      "strict",
+      "tactful",
+      "firm",
+      "outspoken"
+    ],
+    "viOpts": [
+      "nghiêm khắc",
+      "khéo léo, tế nhị",
+      "cứng rắn, kiên quyết",
+      "thẳng thắn, bộc trực"
+    ],
+    "exp": "diplomatic (adj: khéo ứng xử, tế nhị để không làm mất lòng người khác) ≈ tactful (khéo léo, tinh tế).",
+    "trap": "'outspoken' (thẳng thừng, nghĩ gì nói nấy) dễ gây mích lòng, trái nghĩa hoàn toàn với sự khéo léo ngoại giao của 'diplomatic'.",
+    "colloc": [
+      [
+        "deal with sb/sth",
+        "xử lý, giải quyết"
+      ],
+      [
+        "diplomatic / tactful approach",
+        "cách tiếp cận khéo léo"
+      ]
+    ],
+    "vocab": [
+      [
+        "diplomatic (adj)",
+        "khéo ứng xử; thuộc ngoại giao"
+      ],
+      [
+        "tactful (adj)",
+        "tế nhị, khéo léo"
+      ],
+      [
+        "outspoken (adj)",
+        "thẳng tính, bộc trực"
+      ],
+      [
+        "firm (adj)",
+        "kiên quyết"
+      ]
+    ]
+  },
+  {
+    "id": 20,
+    "section": "Part 2",
+    "pid": null,
+    "ans": 0,
+    "stem": "Let’s <u class=\"target-ul\">put off</u> that meeting to next Monday.",
+    "viStem": "Hãy <u class=\"vi-ul\">hoãn</u> cuộc họp đó sang thứ Hai tuần tới nhé.",
+    "opts": [
+      "postpone",
+      "decide",
+      "start",
+      "arrange"
+    ],
+    "viOpts": [
+      "trì hoãn, dời lịch",
+      "quyết định",
+      "bắt đầu",
+      "sắp xếp"
+    ],
+    "exp": "put off (phrasal verb: dời lịch, trì hoãn) ≈ postpone (= delay).",
+    "trap": "Đừng nhầm 'put off' (hoãn) với 'call off' (hủy bỏ hoàn toàn = cancel). Mốc thời gian 'to next Monday' là dấu hiệu chỉ việc dời lịch ('postpone').",
+    "colloc": [
+      [
+        "put off a meeting",
+        "hoãn cuộc họp"
+      ],
+      [
+        "put off + V-ing",
+        "trì hoãn làm gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "postpone (v)",
+        "hoãn lại"
+      ],
+      [
+        "arrange (v)",
+        "sắp xếp"
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "section": "Part 3",
+    "pid": null,
+    "ans": 3,
+    "stem": "Talking about your feelings can help you <u class=\"target-ul\">get clear</u> about what you feel.",
+    "viStem": "Nói ra cảm xúc của mình có thể giúp bạn <u class=\"vi-ul\">hiểu rõ</u> mình đang cảm thấy gì.",
+    "opts": [
+      "get rid of",
+      "control",
+      "banish",
+      "figure out"
+    ],
+    "viOpts": [
+      "loại bỏ",
+      "kiểm soát",
+      "xua đuổi, trục xuất",
+      "tìm ra, hiểu rõ"
+    ],
+    "exp": "get clear about sth (hiểu rõ, làm sáng tỏ điều gì) ≈ figure out (tìm hiểu, ngộ ra). [Hiệu đính nhỏ đề gốc: 'your feeling' → 'your feelings'.]",
+    "trap": "A ('get rid of') và C ('banish') đều mang nghĩa 'loại bỏ/xua đuổi' (gần đồng nghĩa nhau) — mẹo loại trừ cực nhanh! Hơn nữa 'clear' ở đây không phải 'dọn sạch cảm xúc' mà là 'rõ ràng về nhận thức'.",
+    "colloc": [
+      [
+        "get clear about sth",
+        "làm rõ, hiểu rõ điều gì"
+      ],
+      [
+        "figure out what/how...",
+        "tìm hiểu ra điều gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "get rid of (phr v)",
+        "loại bỏ"
+      ],
+      [
+        "banish (v)",
+        "xua đuổi, đày ải"
+      ],
+      [
+        "figure out (phr v)",
+        "hiểu ra, giải quyết được"
+      ]
+    ]
+  },
+  {
+    "id": 22,
+    "section": "Part 3",
+    "pid": null,
+    "ans": 1,
+    "stem": "Few businesses are <u class=\"target-ul\">flourishing</u> in the present economic climate.",
+    "viStem": "Rất ít doanh nghiệp đang <u class=\"vi-ul\">phát triển thịnh vượng / ăn nên làm ra</u> trong bối cảnh kinh tế hiện tại.",
+    "opts": [
+      "taking off",
+      "growing well",
+      "closing down",
+      "setting up"
+    ],
+    "viOpts": [
+      "cất cánh / bắt đầu phất lên",
+      "phát triển tốt, thịnh vượng",
+      "đóng cửa, ngừng hoạt động",
+      "thành lập"
+    ],
+    "exp": "flourish (v: phát triển mạnh mẽ, hưng thịnh) ≈ grow well (tăng trưởng/phát triển tốt).",
+    "trap": "Phân biệt A ('taking off' = mới bắt đầu thành công nhanh chóng/bật lên) và B ('growing well' = phát triển ổn định, hưng thịnh — sát nghĩa 'flourishing' nhất). 'Few' (rất ít) nhấn mạnh kinh tế khó khăn chứ không đổi nghĩa từ gốc!",
+    "colloc": [
+      [
+        "economic climate",
+        "môi trường / bối cảnh kinh tế"
+      ],
+      [
+        "flourishing business",
+        "doanh nghiệp ăn nên làm ra"
+      ]
+    ],
+    "vocab": [
+      [
+        "flourish (v)",
+        "phát triển mạnh, hưng thịnh"
+      ],
+      [
+        "take off (phr v)",
+        "cất cánh; đột ngột thành công"
+      ],
+      [
+        "close down (phr v)",
+        "đóng cửa ngừng kinh doanh"
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "section": "Part 3",
+    "pid": null,
+    "ans": 2,
+    "stem": "His girlfriend’s behavior at the party was <u class=\"target-ul\">unacceptable</u>, which made everyone there shocked.",
+    "viStem": "Hành vi của bạn gái anh ấy tại bữa tiệc thật <u class=\"vi-ul\">không thể chấp nhận được</u>, khiến mọi người ở đó đều bị sốc.",
+    "opts": [
+      "out of the habit",
+      "out of practice",
+      "out of line",
+      "out of sight"
+    ],
+    "viOpts": [
+      "bỏ thói quen",
+      "lụt nghề, thiếu luyện tập",
+      "vượt giới hạn, không chấp nhận được",
+      "khuất tầm mắt"
+    ],
+    "exp": "unacceptable (adj: vượt quá chuẩn mực cho phép, không chấp nhận được) ≈ out of line (đi quá giới hạn, vô lễ/sai trái).",
+    "trap": "Cả 4 phương án đều dùng cấu trúc 'out of ...' để gây nhiễu. Nhớ 'out of line' = hành xử trái chuẩn mực/chệch khỏi hàng lối.",
+    "colloc": [
+      [
+        "be out of line",
+        "cư xử quá trớn, không thể chấp nhận"
+      ],
+      [
+        "out of practice",
+        "không luyện tập nên kém đi"
+      ]
+    ],
+    "vocab": [
+      [
+        "unacceptable (adj)",
+        "không chấp nhận được"
+      ],
+      [
+        "out of sight (idiom)",
+        "khuất tầm mắt"
+      ],
+      [
+        "behavior (n)",
+        "hành vi, cách cư xử"
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "section": "Part 3",
+    "pid": null,
+    "ans": 2,
+    "stem": "He was <u class=\"target-ul\">attentive</u> as Betsy and I talked about our charity concert to help the victims of the recent floods.",
+    "viStem": "Anh ấy rất <u class=\"vi-ul\">chăm chú lắng nghe / quan tâm</u> khi Betsy và tôi nói về buổi hòa nhạc từ thiện giúp các nạn nhân trận lũ gần đây.",
+    "opts": [
+      "negligent",
+      "perceptive",
+      "interested",
+      "indifferent"
+    ],
+    "viOpts": [
+      "cẩu thả, lơ là",
+      "tinh ý, nhạy bén",
+      "quan tâm, hứng thú lắng nghe",
+      "thờ ơ, lãnh đạm"
+    ],
+    "exp": "attentive (adj: chăm chú, chú tâm và quan tâm theo dõi) ≈ interested (có hứng thú, chú tâm).",
+    "trap": "Cẩn thận A ('negligent' — lơ là) và D ('indifferent' — thờ ơ) đều là trái nghĩa! B ('perceptive' = sâu sắc, dễ nhận ra điều ẩn giấu) thiên về trí óc tinh nhạy hơn là thái độ lắng nghe chăm chú ('interested').",
+    "colloc": [
+      [
+        "be attentive to sb/sth",
+        "chăm chú/ân cần với ai/điều gì"
+      ],
+      [
+        "charity concert",
+        "buổi hòa nhạc từ thiện"
+      ]
+    ],
+    "vocab": [
+      [
+        "attentive (adj)",
+        "chăm chú, ân cần"
+      ],
+      [
+        "negligent (adj)",
+        "lơ đễnh, cẩu thả"
+      ],
+      [
+        "perceptive (adj)",
+        "tinh ý, nhạy bén"
+      ],
+      [
+        "indifferent (adj)",
+        "thờ ơ"
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "section": "Part 3",
+    "pid": null,
+    "ans": 2,
+    "stem": "Every year this charity organization <u class=\"target-ul\">takes on</u> volunteers to support the needy and the poor.",
+    "viStem": "Hằng năm, tổ chức từ thiện này <u class=\"vi-ul\">tuyển dụng / nhận vào</u> các tình nguyện viên để hỗ trợ người khó khăn và người nghèo.",
+    "opts": [
+      "interviews",
+      "creates",
+      "recruits",
+      "dismisses"
+    ],
+    "viOpts": [
+      "phỏng vấn",
+      "tạo ra",
+      "tuyển dụng, chiêu mộ",
+      "sa thải, giải tán"
+    ],
+    "exp": "take on (phrasal verb: thuê mướn, tuyển nhân sự/tình nguyện viên) ≈ recruit (tuyển dụng, chiêu mộ).",
+    "trap": "'interviews' mới dừng ở bước hỏi chọn chứ chưa nhận vào làm; 'dismisses' là trái nghĩa (sa thải).",
+    "colloc": [
+      [
+        "take on staff / volunteers",
+        "tuyển nhân viên / tình nguyện viên"
+      ],
+      [
+        "the needy and the poor",
+        "người túng thiếu và người nghèo"
+      ]
+    ],
+    "vocab": [
+      [
+        "recruit (v)",
+        "tuyển dụng"
+      ],
+      [
+        "dismiss (v)",
+        "sa thải, đuổi việc"
+      ],
+      [
+        "needy (adj)",
+        "túng thiếu, nghèo khó"
+      ]
+    ]
+  },
+  {
+    "id": 26,
+    "section": "Part 3",
+    "pid": null,
+    "ans": 2,
+    "stem": "The guards were ordered to get to the king’s room <u class=\"target-ul\">on the double</u>.",
+    "viStem": "Các lính gác được lệnh phải đến phòng nhà vua <u class=\"vi-ul\">ngay lập tức / thật nhanh chóng</u>.",
+    "opts": [
+      "in a large number",
+      "every two hours",
+      "very quickly",
+      "on the second floor"
+    ],
+    "viOpts": [
+      "với số lượng lớn",
+      "cứ mỗi hai giờ",
+      "rất nhanh chóng",
+      "ở tầng hai"
+    ],
+    "exp": "on the double (idiom quân đội: chạy bước đôi, rất nhanh, ngay lập tức) ≈ very quickly.",
+    "trap": "Từ 'double' (gấp đôi, hai) cài bẫy ở cả B ('every two hours') và D ('on the second floor') và A ('large number').",
+    "colloc": [
+      [
+        "on the double",
+        "ngay lập tức, khẩn trương"
+      ],
+      [
+        "be ordered to do sth",
+        "được lệnh làm gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "guard (n)",
+        "lính gác, bảo vệ"
+      ],
+      [
+        "on the double (idiom)",
+        "rất nhanh, ngay lập tức"
+      ]
+    ]
+  },
+  {
+    "id": 27,
+    "section": "Part 3",
+    "pid": null,
+    "ans": 1,
+    "stem": "The editor, preferring a more <u class=\"target-ul\">terse</u> writing style, cut 500 words from the 2000-word article.",
+    "viStem": "Biên tập viên thích lối viết <u class=\"vi-ul\">súc tích / ngắn gọn</u> hơn nên đã cắt bớt 500 từ khỏi bài viết dài 2000 từ.",
+    "opts": [
+      "factual",
+      "concise",
+      "elegant",
+      "descriptive"
+    ],
+    "viOpts": [
+      "dựa trên sự thật",
+      "ngắn gọn, súc tích",
+      "thanh lịch, tinh tế",
+      "có tính miêu tả"
+    ],
+    "exp": "terse (adj: ngắn gọn, súc tích đến mức cô đọng) ≈ concise (ngắn gọn, súc tích).",
+    "trap": "Mạnh dạn dùng ngữ cảnh 'cut 500 words from the 2000-word article' (cắt giảm số lượng từ) để khóa chặt đáp án B ('concise').",
+    "colloc": [
+      [
+        "a terse / concise writing style",
+        "văn phong súc tích, ngắn gọn"
+      ],
+      [
+        "editor (n)",
+        "biên tập viên"
+      ]
+    ],
+    "vocab": [
+      [
+        "terse (adj)",
+        "ngắn gọn, súc tích (đôi khi hơi cộc lốc)"
+      ],
+      [
+        "concise (adj)",
+        "ngắn gọn, cô đọng"
+      ],
+      [
+        "factual (adj)",
+        "có thật, thực tế"
+      ],
+      [
+        "elegant (adj)",
+        "tao nhã, tinh tế"
+      ]
+    ]
+  },
+  {
+    "id": 28,
+    "section": "Part 3",
+    "pid": null,
+    "ans": 2,
+    "stem": "A number of programs have been initiated to provide food and shelter for the <u class=\"target-ul\">underprivileged</u> in the remote areas of the country.",
+    "viStem": "Nhiều chương trình đã được khởi xướng để cung cấp thực phẩm và nơi trú ẩn cho <u class=\"vi-ul\">những người thiệt thòi / nghèo khó</u> ở vùng sâu vùng xa của đất nước.",
+    "opts": [
+      "rich citizens",
+      "active members",
+      "poor inhabitants",
+      "enthusiastic people"
+    ],
+    "viOpts": [
+      "công dân giàu có",
+      "thành viên tích cực",
+      "cư dân nghèo khổ",
+      "những người nhiệt huyết"
+    ],
+    "exp": "the underprivileged (n phr: những người chịu nhiều thiệt thòi về kinh tế–xã hội, ít đặc quyền) ≈ poor inhabitants (cư dân nghèo).",
+    "trap": "Tiền tố 'under-' (= thiếu, dưới mức) kết hợp 'privileged' (= có đặc quyền) suy ra người thiếu thốn — ngược hoàn toàn với A ('rich citizens').",
+    "colloc": [
+      [
+        "provide food and shelter for sb",
+        "cung cấp đồ ăn và chỗ ở cho ai"
+      ],
+      [
+        "remote areas",
+        "vùng sâu vùng xa"
+      ]
+    ],
+    "vocab": [
+      [
+        "underprivileged (adj/n)",
+        "thiệt thòi, kém may mắn"
+      ],
+      [
+        "initiate (v)",
+        "khởi xướng"
+      ],
+      [
+        "inhabitant (n)",
+        "cư dân"
+      ],
+      [
+        "shelter (n)",
+        "nơi trú ẩn"
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "section": "Part 3",
+    "pid": null,
+    "ans": 1,
+    "stem": "My cousin tends to <u class=\"target-ul\">look on the bright side</u> in any circumstance.",
+    "viStem": "Anh/chị họ của tôi có xu hướng <u class=\"vi-ul\">nhìn về mặt tích cực / lạc quan</u> trong mọi hoàn cảnh.",
+    "opts": [
+      "be confident",
+      "be optimistic",
+      "be pessimistic",
+      "be smart"
+    ],
+    "viOpts": [
+      "tự tin",
+      "lạc quan",
+      "bi quan",
+      "thông minh"
+    ],
+    "exp": "look on the bright side (idiom: nhìn vào mặt tươi sáng/tích cực của vấn đề) ≈ be optimistic (lạc quan).",
+    "trap": "A ('confident' = tự tin vào năng lực bản thân) khác với 'optimistic' (lạc quan về kết quả/tương lai). C ('pessimistic' = bi quan) là trái nghĩa!",
+    "colloc": [
+      [
+        "look on the bright side",
+        "nhìn về mặt tích cực"
+      ],
+      [
+        "in any circumstance",
+        "trong bất kỳ hoàn cảnh nào"
+      ]
+    ],
+    "vocab": [
+      [
+        "optimistic (adj)",
+        "lạc quan"
+      ],
+      [
+        "pessimistic (adj)",
+        "bi quan"
+      ],
+      [
+        "circumstance (n)",
+        "hoàn cảnh"
+      ]
+    ]
+  },
+  {
+    "id": 30,
+    "section": "Part 3",
+    "pid": null,
+    "ans": 3,
+    "stem": "Pollution will increase to <u class=\"target-ul\">catastrophic</u> levels unless we develop cleaner power sources.",
+    "viStem": "Ô nhiễm sẽ gia tăng đến mức độ <u class=\"vi-ul\">thảm khốc</u> trừ khi chúng ta phát triển các nguồn năng lượng sạch hơn.",
+    "opts": [
+      "low",
+      "elementary",
+      "advanced",
+      "disastrous"
+    ],
+    "viOpts": [
+      "thấp",
+      "cơ bản, sơ cấp",
+      "tiên tiến, nâng cao",
+      "tai hại, thảm khốc"
+    ],
+    "exp": "catastrophic (adj: mang tính thảm họa, cực kỳ tồi tệ) ≈ disastrous (tai hại, thảm khốc).",
+    "trap": "Ô nhiễm gia tăng 'unless we develop cleaner power sources' chắc chắn dẫn tới hậu quả cực xấu, nhớ cặp danh từ 'catastrophe = disaster'.",
+    "colloc": [
+      [
+        "catastrophic levels / consequences",
+        "mức độ / hậu quả thảm khốc"
+      ],
+      [
+        "cleaner power sources",
+        "nguồn năng lượng sạch hơn"
+      ]
+    ],
+    "vocab": [
+      [
+        "catastrophic (adj)",
+        "thảm khốc"
+      ],
+      [
+        "disastrous (adj)",
+        "tai họa, thảm khốc"
+      ],
+      [
+        "elementary (adj)",
+        "cơ bản, tiểu học"
+      ]
+    ]
+  },
+  {
+    "id": 31,
+    "section": "Part 4",
+    "pid": null,
+    "ans": 1,
+    "stem": "It was <u class=\"target-ul\">inevitable</u> that the smaller company should merge with the larger.",
+    "viStem": "Việc công ty nhỏ hơn sáp nhập với công ty lớn hơn là điều <u class=\"vi-ul\">không thể tránh khỏi</u>.",
+    "opts": [
+      "important",
+      "unavoidable",
+      "urgent",
+      "necessary"
+    ],
+    "viOpts": [
+      "quan trọng",
+      "không thể tránh khỏi",
+      "khẩn cấp",
+      "cần thiết"
+    ],
+    "exp": "inevitable (adj: chắc chắn xảy ra, không thể ngăn cản hay tránh khỏi) ≈ unavoidable (không thể tránh khỏi).",
+    "trap": "'necessary' (cần thiết) và 'important' (quan trọng) nói về nhu cầu/giá trị, khác hoàn toàn với tính tất yếu khách quan của 'inevitable' (= unavoidable).",
+    "colloc": [
+      [
+        "merge with sth",
+        "sáp nhập với công ty nào"
+      ],
+      [
+        "it is inevitable that...",
+        "điều tất yếu là..."
+      ]
+    ],
+    "vocab": [
+      [
+        "inevitable (adj)",
+        "tất yếu, không thể tránh khỏi"
+      ],
+      [
+        "unavoidable (adj)",
+        "không thể tránh khỏi"
+      ],
+      [
+        "merge (v)",
+        "sáp nhập, hợp nhất"
+      ],
+      [
+        "urgent (adj)",
+        "khẩn cấp"
+      ]
+    ]
+  },
+  {
+    "id": 32,
+    "section": "Part 4",
+    "pid": null,
+    "ans": 1,
+    "stem": "He has sold his house and has no job and so now <u class=\"target-ul\">he has next to nothing</u>.",
+    "viStem": "Anh ấy đã bán nhà và lại thất nghiệp nên bây giờ <u class=\"vi-ul\">anh ấy hầu như không còn đồng nào</u>.",
+    "opts": [
+      "he has a few things",
+      "he has almost no money",
+      "he has nothing at all",
+      "he is unemployed"
+    ],
+    "viOpts": [
+      "anh ấy có một vài thứ",
+      "anh ấy hầu như không còn tiền",
+      "anh ấy chẳng có gì hết (tuyệt đối)",
+      "anh ấy bị thất nghiệp"
+    ],
+    "exp": "next to nothing (idiom: cực kỳ ít, gần như bằng không — tương đương 'almost nothing') ≈ he has almost no money.",
+    "trap": "Bẫy tinh vi nhất câu này: C ('he has nothing at all' = bằng 0 tuyệt đối) mạnh hơn nghĩa 'gần như chẳng còn gì' của 'next to nothing' (= almost none)! Ngoài ra D ('unemployed') chỉ lặp lại ý 'has no job' phía trước.",
+    "colloc": [
+      [
+        "next to nothing",
+        "hầu như chẳng có gì / rất ít tiền"
+      ],
+      [
+        "cost next to nothing",
+        "rẻ như cho"
+      ]
+    ],
+    "vocab": [
+      [
+        "next to nothing (idiom)",
+        "gần như không có gì"
+      ],
+      [
+        "unemployed (adj)",
+        "thất nghiệp"
+      ]
+    ]
+  },
+  {
+    "id": 33,
+    "section": "Part 4",
+    "pid": null,
+    "ans": 3,
+    "stem": "It is such a prestigious university that only excellent students <u class=\"target-ul\">are entitled to</u> a full scholarship each year.",
+    "viStem": "Đó là một trường đại học danh giá đến mức chỉ những sinh viên xuất sắc mới <u class=\"vi-ul\">có quyền / đủ tư cách được hưởng</u> học bổng toàn phần mỗi năm.",
+    "opts": [
+      "have the right to refuse",
+      "have the obligation to",
+      "are refused the right to",
+      "are given the right to"
+    ],
+    "viOpts": [
+      "có quyền từ chối",
+      "có nghĩa vụ phải",
+      "bị từ chối quyền",
+      "được trao quyền"
+    ],
+    "exp": "be entitled to sth (có quyền chính đáng được hưởng thứ gì) ≈ be given the right to (được trao quyền).",
+    "trap": "Đọc kỹ các từ gài bẫy: 'refuse' (từ chối) ở A và C đảo ngược nghĩa, còn B ('obligation' = nghĩa vụ bắt buộc) sai hẳn sắc thái quyền lợi.",
+    "colloc": [
+      [
+        "be entitled to sth / to do sth",
+        "có quyền hưởng / làm điều gì"
+      ],
+      [
+        "a full scholarship",
+        "học bổng toàn phần"
+      ]
+    ],
+    "vocab": [
+      [
+        "prestigious (adj)",
+        "danh giá, uy tín"
+      ],
+      [
+        "entitle (v)",
+        "cho quyền; đặt tựa đề"
+      ],
+      [
+        "obligation (n)",
+        "nghĩa vụ"
+      ]
+    ]
+  },
+  {
+    "id": 34,
+    "section": "Part 4",
+    "pid": null,
+    "ans": 0,
+    "stem": "To prepare for a job interview, you should jot down your <u class=\"target-ul\">qualifications</u>, work experience as well as some important information about yourself.",
+    "viStem": "Để chuẩn bị cho buổi phỏng vấn xin việc, bạn nên ghi nhanh ra <u class=\"vi-ul\">bằng cấp / trình độ chuyên môn</u>, kinh nghiệm làm việc cũng như một số thông tin quan trọng về bản thân.",
+    "opts": [
+      "what you have earned through study",
+      "your bio data and special qualities",
+      "what you have experienced",
+      "your own qualities in real life"
+    ],
+    "viOpts": [
+      "những bằng cấp/trình độ đạt được qua học tập",
+      "sơ yếu lý lịch và phẩm chất đặc biệt",
+      "những gì bạn đã trải nghiệm",
+      "phẩm chất cá nhân trong đời thực"
+    ],
+    "exp": "qualifications (n: bằng cấp, chứng chỉ chuyên môn đạt được sau quá trình học tập/đào tạo) ≈ what you have earned through study. [Hiệu đính đề gốc: xóa ký hiệu phương án bị lặp thừa 'A. D.', 'B. B.', 'C. A.', 'D. C.' trong file PDF gốc.]",
+    "trap": "Bẫy từ đồng gốc: chữ 'qualities' (phẩm chất) ở B và D rất giống 'qualifications' (bằng cấp), còn C ('what you have experienced') trùng với 'work experience' ngay sau dấu phẩy!",
+    "colloc": [
+      [
+        "jot down",
+        "ghi nhanh, ghi chú vắn tắt"
+      ],
+      [
+        "academic qualifications",
+        "bằng cấp học thuật"
+      ]
+    ],
+    "vocab": [
+      [
+        "qualification (n)",
+        "bằng cấp, trình độ chuyên môn"
+      ],
+      [
+        "jot down (phr v)",
+        "ghi chép nhanh"
+      ],
+      [
+        "bio data (n)",
+        "dữ liệu lý lịch cá nhân"
+      ]
+    ]
+  },
+  {
+    "id": 35,
+    "section": "Part 4",
+    "pid": null,
+    "ans": 3,
+    "stem": "Denise has been <u class=\"target-ul\">burning the midnight oil</u> trying to finish this report, so I reckon she is exhausted now.",
+    "viStem": "Denise đã <u class=\"vi-ul\">thức khuya làm việc / cày đêm</u> để cố hoàn thành báo cáo này, nên tôi nghĩ giờ cô ấy kiệt sức rồi.",
+    "opts": [
+      "having lots of food late at night",
+      "exercising regularly to keep fit",
+      "making every attempt possible",
+      "staying up working late at night"
+    ],
+    "viOpts": [
+      "ăn nhiều đồ ăn lúc khuya",
+      "tập thể dục đều đặn giữ dáng",
+      "cố gắng hết sức có thể",
+      "thức khuya làm việc/học bài"
+    ],
+    "exp": "burn the midnight oil (idiom: đốt dầu lúc nửa đêm = thức khuya học tập/làm việc) ≈ staying up working late at night.",
+    "trap": "C ('making every attempt possible') chỉ nói chung sự cố gắng, thiếu yếu tố thời gian 'midnight' (khuya muộn).",
+    "colloc": [
+      [
+        "burn the midnight oil",
+        "thức khuya làm việc/học hành"
+      ],
+      [
+        "be exhausted",
+        "kiệt sức"
+      ]
+    ],
+    "vocab": [
+      [
+        "reckon (v)",
+        "cho rằng, nghĩ rằng"
+      ],
+      [
+        "exhausted (adj)",
+        "kiệt sức"
+      ]
+    ]
+  },
+  {
+    "id": 36,
+    "section": "Part 4",
+    "pid": null,
+    "ans": 0,
+    "stem": "Tet marks the beginning of spring and, for <u class=\"target-ul\">agrarian people</u> who depend on the lunar calendar to manage their crops, the start of the year.",
+    "viStem": "Tết đánh dấu sự khởi đầu của mùa xuân và, đối với <u class=\"vi-ul\">người làm nông / cư dân nông nghiệp</u> vốn phụ thuộc vào âm lịch để canh tác mùa vụ, là sự khởi đầu của năm mới.",
+    "opts": [
+      "farmers",
+      "old people",
+      "traditional ones",
+      "minority people"
+    ],
+    "viOpts": [
+      "nông dân",
+      "người cao tuổi",
+      "những người truyền thống",
+      "người dân tộc thiểu số"
+    ],
+    "exp": "agrarian (adj: thuộc nông nghiệp, liên quan đến đất đai và trồng trọt) → agrarian people ≈ farmers (nông dân).",
+    "trap": "Bối cảnh 'Tet' và 'lunar calendar' có thể khiến học sinh nhầm sang C ('traditional ones'), nhưng cụm giải thích kế tiếp 'to manage their crops' (mùa màng) khẳng định chắc chắn là 'farmers'.",
+    "colloc": [
+      [
+        "agrarian society / people",
+        "xã hội / cư dân nông nghiệp"
+      ],
+      [
+        "lunar calendar",
+        "âm lịch"
+      ]
+    ],
+    "vocab": [
+      [
+        "agrarian (adj)",
+        "thuộc về nông nghiệp"
+      ],
+      [
+        "crop (n)",
+        "mùa màng, hoa màu"
+      ],
+      [
+        "minority (n)",
+        "dân tộc thiểu số"
+      ]
+    ]
+  },
+  {
+    "id": 37,
+    "section": "Part 4",
+    "pid": null,
+    "ans": 1,
+    "stem": "Don’t <u class=\"target-ul\">play down</u> John’s contribution to the research.",
+    "viStem": "Đừng <u class=\"vi-ul\">xem nhẹ / hạ thấp</u> sự đóng góp của John đối với nghiên cứu này.",
+    "opts": [
+      "go along with",
+      "undervalue",
+      "pretend",
+      "cooperate"
+    ],
+    "viOpts": [
+      "đồng tình, hưởng ứng",
+      "đánh giá thấp, xem nhẹ",
+      "giả vờ",
+      "hợp tác"
+    ],
+    "exp": "play down (phrasal verb: làm giảm tầm quan trọng của điều gì, coi nhẹ) ≈ undervalue (đánh giá thấp).",
+    "trap": "Đừng nhầm với 'play up' (phóng đại tầm quan trọng — trái nghĩa; hoặc gây trục trặc) hay 'play along' (hùa theo, giả vờ đồng tình).",
+    "colloc": [
+      [
+        "play down one's contribution / role",
+        "hạ thấp vai trò/đóng góp của ai"
+      ],
+      [
+        "go along with sb/sth",
+        "đồng ý/tuân theo"
+      ]
+    ],
+    "vocab": [
+      [
+        "play down (phr v)",
+        "giảm nhẹ, xem thường"
+      ],
+      [
+        "undervalue (v)",
+        "đánh giá thấp"
+      ],
+      [
+        "contribution (n)",
+        "sự đóng góp"
+      ]
+    ]
+  },
+  {
+    "id": 38,
+    "section": "Part 4",
+    "pid": null,
+    "ans": 1,
+    "stem": "I’m afraid I’m getting <u class=\"target-ul\">cold feet about</u> this scheme as I’m not sure it’s such a good idea.",
+    "viStem": "Tôi e là mình đang cảm thấy <u class=\"vi-ul\">lo lắng / chùn bước trước</u> kế hoạch này vì tôi không chắc đó là một ý tưởng hay.",
+    "opts": [
+      "happy about",
+      "worried about",
+      "confident of",
+      "calm about"
+    ],
+    "viOpts": [
+      "vui vẻ về",
+      "lo lắng, e ngại về",
+      "tự tin về",
+      "bình tĩnh về"
+    ],
+    "exp": "get cold feet (about sth) (idiom: đâm ra lo lắng, mất can đảm hoặc do dự phút chót) ≈ worried about.",
+    "trap": "Cả 3 đáp án A ('happy'), C ('confident'), D ('calm') đều là cảm xúc tích cực — duy nhất B ('worried about') mang sắc thái lo sợ khớp với 'not sure it's such a good idea'.",
+    "colloc": [
+      [
+        "get cold feet about sth",
+        "chùn bước / run sợ về điều gì"
+      ],
+      [
+        "scheme (n)",
+        "kế hoạch, đề án"
+      ]
+    ],
+    "vocab": [
+      [
+        "scheme (n)",
+        "kế hoạch, âm mưu"
+      ],
+      [
+        "worried (adj)",
+        "lo lắng"
+      ],
+      [
+        "confident (adj)",
+        "tự tin"
+      ]
+    ]
+  },
+  {
+    "id": 39,
+    "section": "Part 4",
+    "pid": null,
+    "ans": 1,
+    "stem": "<u class=\"target-ul\">Mobile</u> libraries bring books to children in many small communities. These libraries travel from town to town in cars, vans, or trucks.",
+    "viStem": "Các thư viện <u class=\"vi-ul\">lưu động</u> mang sách đến cho trẻ em ở nhiều cộng đồng nhỏ. Những thư viện này đi từ thị trấn này sang thị trấn khác bằng ô tô, xe van hoặc xe tải.",
+    "opts": [
+      "Staying in one place",
+      "Moving from place to place",
+      "Changing shape or expression easily and frequently",
+      "Being bent easily and quickly"
+    ],
+    "viOpts": [
+      "ở yên một chỗ",
+      "di chuyển từ nơi này sang nơi khác",
+      "thay đổi hình dạng/biểu cảm nhanh",
+      "dễ uốn cong nhanh chóng"
+    ],
+    "exp": "mobile (adj: có thể di chuyển, lưu động) ≈ Moving from place to place. [Hiệu đính đề gốc: 'brings' → 'bring'; 'from towns to towns' → 'from town to town'.]",
+    "trap": "A là trái nghĩa; C & D mô tả nghĩa của từ 'flexible / malleable' (linh hoạt, dễ uốn) — rất dễ bị lừa nếu không đọc câu giải thích ngay sau.",
+    "colloc": [
+      [
+        "mobile library / clinic",
+        "thư viện / phòng khám lưu động"
+      ],
+      [
+        "from town to town",
+        "từ thị trấn này qua thị trấn khác"
+      ]
+    ],
+    "vocab": [
+      [
+        "mobile (adj)",
+        "lưu động, di động"
+      ],
+      [
+        "community (n)",
+        "cộng đồng"
+      ],
+      [
+        "bend - bent (v)",
+        "uốn cong"
+      ]
+    ]
+  },
+  {
+    "id": 40,
+    "section": "Part 4",
+    "pid": null,
+    "ans": 0,
+    "stem": "The government has launched a new road safety campaign <u class=\"target-ul\">in an attempt</u> to reduce the number of road accidents.",
+    "viStem": "Chính phủ đã phát động một chiến dịch an toàn giao thông đường bộ mới <u class=\"vi-ul\">trong nỗ lực / nhằm cố gắng</u> giảm số vụ tai nạn giao thông.",
+    "opts": [
+      "to try to",
+      "to intend to",
+      "to plan to",
+      "to aim to"
+    ],
+    "viOpts": [
+      "để cố gắng làm gì",
+      "để có ý định",
+      "để lên kế hoạch",
+      "để nhắm mục tiêu"
+    ],
+    "exp": "in an attempt to V (với nỗ lực, nhằm cố gắng làm gì) ≈ to try to V. [Ghi chú đề gốc: gạch chân thiếu giới từ 'to' nhưng các lựa chọn đều kèm 'to ... to'.]",
+    "trap": "B ('intend to' = dự định), C ('plan to' = lên kế hoạch) mới ở trong suy nghĩ/bản thảo, còn 'launch a campaign in an attempt to...' là ĐÃ bắt tay hành động để cố gắng đạt kết quả (= try to).",
+    "colloc": [
+      [
+        "launch a campaign",
+        "phát động chiến dịch"
+      ],
+      [
+        "in an attempt to V",
+        "với nỗ lực làm gì"
+      ]
+    ],
+    "vocab": [
+      [
+        "attempt (n/v)",
+        "sự nỗ lực / cố gắng"
+      ],
+      [
+        "intend (v)",
+        "dự định"
+      ],
+      [
+        "aim (v)",
+        "nhằm mục đích"
+      ]
+    ]
+  },
+  {
+    "id": 41,
+    "section": "Part 5",
+    "pid": null,
+    "ans": 3,
+    "stem": "With so many daily design resources, how do you <u class=\"target-ul\">stay up-to-date</u> with technology without spending too much time on it?",
+    "viStem": "Với quá nhiều tài nguyên thiết kế mỗi ngày, làm thế nào bạn <u class=\"vi-ul\">cập nhật thông tin mới nhất</u> về công nghệ mà không tốn quá nhiều thời gian cho nó?",
+    "opts": [
+      "use social network daily",
+      "update new status",
+      "connect to the Internet all day",
+      "get latest information"
+    ],
+    "viOpts": [
+      "dùng mạng xã hội hằng ngày",
+      "cập nhật trạng thái mới",
+      "kết nối Internet cả ngày",
+      "nắm bắt thông tin mới nhất"
+    ],
+    "exp": "stay up-to-date with sth (theo kịp, cập nhật thông tin mới nhất về lĩnh vực gì) ≈ get latest information. [Hiệu đính đề gốc: 'stay-up-date' → 'stay up-to-date'.]",
+    "trap": "B ('update new status') đánh lừa bằng từ 'update', nhưng 'đăng trạng thái mới' trên mạng xã hội khác hoàn toàn việc nắm bắt kiến thức/thông tin mới nhất ('get latest information').",
+    "colloc": [
+      [
+        "stay up-to-date with sth",
+        "cập nhật kịp thời với cái gì"
+      ],
+      [
+        "without spending too much time",
+        "mà không tốn quá nhiều thời gian"
+      ]
+    ],
+    "vocab": [
+      [
+        "up-to-date (adj)",
+        "cập nhật, mới nhất"
+      ],
+      [
+        "resource (n)",
+        "nguồn tài nguyên"
+      ],
+      [
+        "latest (adj)",
+        "mới nhất (khác 'last' = cuối cùng)"
+      ]
+    ]
+  },
+  {
+    "id": 42,
+    "section": "Part 5",
+    "pid": null,
+    "ans": 2,
+    "stem": "My aunt’s new book <u class=\"target-ul\">is published</u> next year.",
+    "viStem": "Cuốn sách mới của dì tôi sẽ <u class=\"vi-ul\">được xuất bản / phát hành</u> vào năm tới.",
+    "opts": [
+      "comes up",
+      "comes on",
+      "comes out",
+      "comes in"
+    ],
+    "viOpts": [
+      "nảy sinh, được nhắc tới",
+      "bắt đầu (chương trình), tiến triển",
+      "được phát hành, xuất bản",
+      "đi vào, trở nên thịnh hành"
+    ],
+    "exp": "be published (được xuất bản, phát hành) ≈ come out (ra mắt sách/báo/phim — động từ chủ động!).",
+    "trap": "Phân biệt kỹ cụm động từ với 'come': 'come out' (xuất bản/ra mắt — không chia bị động!), 'come up' (nảy sinh/được đề cập), 'come on' (tiến triển/bật lên), 'come in' (mốt thịnh hành/bước vào).",
+    "colloc": [
+      [
+        "a book comes out",
+        "một cuốn sách được phát hành"
+      ],
+      [
+        "come up with an idea",
+        "nghĩ ra ý tưởng"
+      ]
+    ],
+    "vocab": [
+      [
+        "publish (v)",
+        "xuất bản"
+      ],
+      [
+        "come out (phr v)",
+        "ra mắt, phát hành, lộ ra"
+      ],
+      [
+        "come up (phr v)",
+        "xuất hiện, nảy sinh"
+      ]
+    ]
+  },
+  {
+    "id": 43,
+    "section": "Part 5",
+    "pid": null,
+    "ans": 2,
+    "stem": "Many organizations have been <u class=\"target-ul\">involved in</u> drawing up the report on environmental campaigns.",
+    "viStem": "Nhiều tổ chức đã <u class=\"vi-ul\">tham gia vào</u> việc soạn thảo báo cáo về các chiến dịch môi trường.",
+    "opts": [
+      "concerned about",
+      "confined in",
+      "engaged in",
+      "enquired about"
+    ],
+    "viOpts": [
+      "lo lắng, bận tâm về",
+      "bị giam hãm/giới hạn trong",
+      "tham gia, góp mặt trong",
+      "hỏi thăm về"
+    ],
+    "exp": "be involved in sth/V-ing (tham gia, dính dáng vào hoạt động gì) ≈ be engaged in.",
+    "trap": "Đừng nhầm A ('concerned about' = lo lắng) dù hai giới từ hay đi chung với 'concern'. Với nghĩa 'tham gia công việc/dự án', dùng 'involved in = engaged in'.",
+    "colloc": [
+      [
+        "be involved in / engaged in V-ing",
+        "tham gia vào việc gì"
+      ],
+      [
+        "draw up a report",
+        "soạn thảo báo cáo"
+      ]
+    ],
+    "vocab": [
+      [
+        "involved (adj)",
+        "có tham gia, liên quan"
+      ],
+      [
+        "engaged (adj)",
+        "đang tham gia; đã đính hôn"
+      ],
+      [
+        "confine (v)",
+        "giam giữ, hạn chế"
+      ],
+      [
+        "enquire (v)",
+        "hỏi han"
+      ]
+    ]
+  },
+  {
+    "id": 44,
+    "section": "Part 5",
+    "pid": null,
+    "ans": 2,
+    "stem": "Lack of water and nutrients has <u class=\"target-ul\">impeded</u> the growth of these cherry tomato plants.",
+    "viStem": "Việc thiếu nước và chất dinh dưỡng đã <u class=\"vi-ul\">cản trở / kìm hãm</u> sự phát triển của những cây cà chua bi này.",
+    "opts": [
+      "promoted",
+      "realized",
+      "prevented",
+      "assisted"
+    ],
+    "viOpts": [
+      "thúc đẩy, quảng bá",
+      "nhận ra, hiện thực hóa",
+      "ngăn cản, cản trở",
+      "hỗ trợ, giúp đỡ"
+    ],
+    "exp": "impede (v: cản trở, kìm hãm, làm chậm tiến trình) ≈ prevent (ngăn cản, cản trở). [Hiệu đính đề gốc: bổ sung dấu chấm cuối câu.]",
+    "trap": "A ('promoted' = thúc đẩy) và D ('assisted' = giúp đỡ) đều mang nghĩa tích cực trái với hệ quả 'Lack of water and nutrients' (thiếu nước và dinh dưỡng).",
+    "colloc": [
+      [
+        "impede the growth / progress of sth",
+        "cản trở sự phát triển / tiến triển của gì"
+      ],
+      [
+        "lack of nutrients",
+        "thiếu chất dinh dưỡng"
+      ]
+    ],
+    "vocab": [
+      [
+        "impede (v)",
+        "cản trở, kìm hãm"
+      ],
+      [
+        "nutrient (n)",
+        "chất dinh dưỡng"
+      ],
+      [
+        "promote (v)",
+        "thúc đẩy"
+      ],
+      [
+        "assist (v)",
+        "hỗ trợ"
+      ]
+    ]
+  },
+  {
+    "id": 45,
+    "section": "Part 5",
+    "pid": null,
+    "ans": 2,
+    "stem": "Peter is <u class=\"target-ul\">the black sheep</u> of the family, so he is never welcomed there.",
+    "viStem": "Peter là <u class=\"vi-ul\">thành viên hư hỏng và đáng xấu hổ</u> của gia đình, vì vậy anh ấy không bao giờ được chào đón ở đó.",
+    "opts": [
+      "the only child",
+      "the eldest child",
+      "a bad and embarrassing member",
+      "a beloved member"
+    ],
+    "viOpts": [
+      "con một",
+      "con cả",
+      "một thành viên tồi tệ, gây xấu hổ",
+      "một thành viên được yêu quý"
+    ],
+    "exp": "the black sheep of the family (idiom: 'con cừu đen' = người khác biệt xấu, làm gia đình mất mặt) ≈ a bad and embarrassing member.",
+    "trap": "Mệnh đề kết quả 'so he is never welcomed there' lập tức loại D ('beloved') và cho thấy nghĩa tiêu cực rõ ràng.",
+    "colloc": [
+      [
+        "the black sheep of the family",
+        "đứa con phá gia chi tử / kẻ đáng xấu hổ trong nhà"
+      ]
+    ],
+    "vocab": [
+      [
+        "embarrassing (adj)",
+        "gây xấu hổ, ngượng ngùng"
+      ],
+      [
+        "beloved (adj)",
+        "được yêu thương"
+      ],
+      [
+        "eldest (adj)",
+        "lớn tuổi nhất (trong gia đình)"
+      ]
+    ]
+  },
+  {
+    "id": 46,
+    "section": "Part 5",
+    "pid": null,
+    "ans": 2,
+    "stem": "A <u class=\"target-ul\">striking</u> example of a successful multiethnic country is Switzerland, where French, German, and Italian speakers from diverse religious groups live and work in harmony and prosperity.",
+    "viStem": "Một ví dụ <u class=\"vi-ul\">nổi bật / ấn tượng</u> về quốc gia đa sắc tộc thành công là Thụy Sĩ, nơi những người nói tiếng Pháp, Đức và Ý từ các nhóm tôn giáo đa dạng cùng sống và làm việc trong hòa hợp và thịnh vượng.",
+    "opts": [
+      "characteristic",
+      "legitimate",
+      "remarkable",
+      "spontaneous"
+    ],
+    "viOpts": [
+      "đặc trưng, điển hình",
+      "hợp pháp, chính đáng",
+      "đáng chú ý, nổi bật",
+      "tự phát, ngẫu hứng"
+    ],
+    "exp": "striking (adj: nổi bật, gây ấn tượng mạnh, dễ nhận thấy) ≈ remarkable (đáng chú ý, nổi bật). [Hiệu đính đề gốc: 'work harmony' → 'work in harmony'.]",
+    "trap": "A ('characteristic' = điển hình) dễ gây phân vân, nhưng 'striking example' nhấn mạnh sự nổi bật, ấn tượng vượt trội (= remarkable) chứ không chỉ là nét đặc trưng thông thường.",
+    "colloc": [
+      [
+        "a striking example / contrast",
+        "ví dụ / sự tương phản nổi bật"
+      ],
+      [
+        "live in harmony and prosperity",
+        "sống trong hòa hợp và thịnh vượng"
+      ]
+    ],
+    "vocab": [
+      [
+        "striking (adj)",
+        "nổi bật, ấn tượng"
+      ],
+      [
+        "multiethnic (adj)",
+        "đa sắc tộc"
+      ],
+      [
+        "legitimate (adj)",
+        "hợp pháp"
+      ],
+      [
+        "spontaneous (adj)",
+        "tự phát"
+      ]
+    ]
+  },
+  {
+    "id": 47,
+    "section": "Part 5",
+    "pid": null,
+    "ans": 1,
+    "stem": "Because she was a few minutes late, she <u class=\"target-ul\">walked quietly</u> into class and sat in the back of the room.",
+    "viStem": "Vì đi muộn vài phút, cô ấy <u class=\"vi-ul\">đi rón rén / nhẹ nhàng</u> vào lớp và ngồi ở cuối phòng.",
+    "opts": [
+      "rambled",
+      "tiptoed",
+      "crawled",
+      "stumbled"
+    ],
+    "viOpts": [
+      "đi lang thang, nói lan man",
+      "đi nhón chân, rón rén",
+      "bò, trườn",
+      "vấp ngã, đi loạng choạng"
+    ],
+    "exp": "walk quietly (đi nhẹ nhàng không gây tiếng động) ≈ tiptoe (đi rón rén bằng mũi chân).",
+    "trap": "Phân biệt các động từ di chuyển: 'ramble' (đi dạo vẩn vơ không mục đích), 'crawl' (bò bằng tay chân), 'stumble' (đi vấp ngã/lảo đảo — dễ gây ồn!). Chỉ 'tiptoe' diễn tả hành động lén bước nhẹ.",
+    "colloc": [
+      [
+        "tiptoe into the room",
+        "rón rén bước vào phòng"
+      ],
+      [
+        "in the back of the room",
+        "ở phía cuối phòng"
+      ]
+    ],
+    "vocab": [
+      [
+        "tiptoe (v)",
+        "đi nhón chân, rón rén"
+      ],
+      [
+        "ramble (v)",
+        "đi lang thang; nói lan man"
+      ],
+      [
+        "crawl (v)",
+        "bò, trườn"
+      ],
+      [
+        "stumble (v)",
+        "vấp phải, đi loạng choạng"
+      ]
+    ]
+  },
+  {
+    "id": 48,
+    "section": "Part 5",
+    "pid": null,
+    "ans": 1,
+    "stem": "I strongly recommend that you should take out an insurance policy on the house <u class=\"target-ul\">for your own peace of mind</u>.",
+    "viStem": "Tôi đặc biệt khuyên bạn nên mua bảo hiểm cho ngôi nhà <u class=\"vi-ul\">để bạn được an tâm</u>.",
+    "opts": [
+      "to stop you sleeping",
+      "to stop you worrying",
+      "to stop you thinking",
+      "to stop you believing"
+    ],
+    "viOpts": [
+      "để làm bạn ngừng ngủ",
+      "để giúp bạn ngừng lo lắng (an tâm)",
+      "để làm bạn ngừng suy nghĩ",
+      "để làm bạn ngừng tin tưởng"
+    ],
+    "exp": "for your own peace of mind (idiom: để tâm trí được bình yên, không còn lo âu) ≈ to stop you worrying. [Ghi chú: đề gốc dùng giới từ 'in the house', chuẩn tự nhiên là 'on the house'.]",
+    "trap": "A ('sleeping') và C ('thinking') là bẫy từ ngữ liên tưởng với chữ 'peace' và 'mind' — mua bảo hiểm giúp loại bỏ nỗi lo ('worrying').",
+    "colloc": [
+      [
+        "take out an insurance policy",
+        "mua hợp đồng bảo hiểm"
+      ],
+      [
+        "for one's own peace of mind",
+        "để cho yên tâm"
+      ]
+    ],
+    "vocab": [
+      [
+        "peace of mind (idiom)",
+        "sự an tâm, thanh thản"
+      ],
+      [
+        "insurance policy (n)",
+        "hợp đồng bảo hiểm"
+      ],
+      [
+        "recommend (v)",
+        "khuyên, đề xuất"
+      ]
+    ]
+  },
+  {
+    "id": 49,
+    "section": "Part 5",
+    "pid": null,
+    "ans": 3,
+    "stem": "Her style of dress <u class=\"target-ul\">accentuated</u> her extreme slenderness.",
+    "viStem": "Phong cách ăn mặc của cô ấy đã <u class=\"vi-ul\">làm nổi bật / tôn lên</u> dáng người cực kỳ mảnh mai của cô.",
+    "opts": [
+      "betrayed",
+      "revealed",
+      "disfigured",
+      "emphasized"
+    ],
+    "viOpts": [
+      "phản bội, làm lộ (bí mật)",
+      "tiết lộ, hé lộ",
+      "làm biến dạng, xấu đi",
+      "nhấn mạnh, làm nổi bật"
+    ],
+    "exp": "accentuate (v: nhấn mạnh, làm cho rõ nét/nổi bật hơn; gốc từ 'accent') ≈ emphasize (nhấn mạnh, làm nổi bật).",
+    "trap": "B ('revealed' = phơi bày điều đang giấu kín) không sát bằng D ('emphasized' = làm nổi rõ nét đẹp/đặc điểm vốn có). C ('disfigured' = làm biến dạng) mang nghĩa xấu hoàn toàn.",
+    "colloc": [
+      [
+        "accentuate / emphasize a feature",
+        "tôn lên / nhấn mạnh một đường nét"
+      ],
+      [
+        "extreme slenderness",
+        "vẻ mảnh khảnh cực độ"
+      ]
+    ],
+    "vocab": [
+      [
+        "accentuate (v)",
+        "làm nổi bật, nhấn mạnh"
+      ],
+      [
+        "slenderness (n)",
+        "sự mảnh mai, thon thả"
+      ],
+      [
+        "disfigure (v)",
+        "làm biến dạng"
+      ],
+      [
+        "emphasize (v)",
+        "nhấn mạnh"
+      ]
+    ]
+  },
+  {
+    "id": 50,
+    "section": "Part 5",
+    "pid": null,
+    "ans": 1,
+    "stem": "The sale of drugs is <u class=\"target-ul\">controlled by law</u> in most countries.",
+    "viStem": "Việc mua bán thuốc/dược phẩm được <u class=\"vi-ul\">kiểm soát / hạn chế bởi pháp luật</u> ở hầu hết các quốc gia.",
+    "opts": [
+      "binding",
+      "restricted",
+      "illegal",
+      "permitted"
+    ],
+    "viOpts": [
+      "ràng buộc pháp lý (hợp đồng)",
+      "bị hạn chế, kiểm soát",
+      "bất hợp pháp, bị cấm hoàn toàn",
+      "được phép tự do"
+    ],
+    "exp": "controlled by law (bị quản lý, đặt dưới sự hạn chế/kiểm soát của luật pháp) ≈ restricted (bị giới hạn, kiểm soát). [Hiệu đính đề gốc: 'The sale of drug' → 'The sale of drugs'.]",
+    "trap": "Bẫy kinh điển! Rất nhiều học sinh chọn C ('illegal' = bất hợp pháp) vì liên tưởng từ 'drugs' thành ma túy. Nhưng 'controlled by law' nghĩa là được quản lý/kiểm soát chặt (VD: thuốc kê đơn), tức 'restricted', KHÔNG phải cấm tiệt ('illegal') hay tự do ('permitted').",
+    "colloc": [
+      [
+        "be controlled by law",
+        "được luật pháp kiểm soát"
+      ],
+      [
+        "restricted access / sale",
+        "sự tiếp cận / buôn bán bị hạn chế"
+      ]
+    ],
+    "vocab": [
+      [
+        "restricted (adj)",
+        "bị hạn chế, kiểm soát"
+      ],
+      [
+        "binding (adj)",
+        "có tính ràng buộc"
+      ],
+      [
+        "illegal (adj)",
+        "bất hợp pháp"
+      ],
+      [
+        "permitted (adj)",
+        "được cho phép"
+      ]
+    ]
+  }
+];
+const LETTERS = ['A', 'B', 'C', 'D'];
+const PARTS = ['Part 1', 'Part 2', 'Part 3', 'Part 4', 'Part 5'];
+const EXAM_DURATION_SEC = 45 * 60;
+
+const state = {
+  mode: 'practice',       // 'practice' | 'test'
+  view: 'full',           // 'full' | 'focus'
+  part: 'all',
+  filter: 'all',
+  globalVi: false,
+  autoGrade: true,
+  activeHlColor: 1,
+  eraserMode: false,
+  focusIndex: 0,
+  activeQid: 1,
+  practiceAns: {},        // qid -> optIdx
+  practiceChecked: {},    // qid -> true
+  testAns: {},            // qid -> optIdx
+  testSubmitted: false,
+  lastSubmission: null,
+  flagged: {},            // qid -> true
+  viOpen: {},             // qid -> true
+  timerSec: EXAM_DURATION_SEC,
+  timerRunning: false,
+  timerHandle: null,
+  testStartedAt: null,
+  vocab: [],
+  ttsPrefs: { voiceName: '', rate: 0.95 },
+  lastSelectionText: '',
+  lastSelectionQid: null,
+  lastSelectionRange: null
+};
+
+// ===== INIT =====
+function init() {
+  loadVocab();
+  loadTtsPrefs();
+  loadSplitRatio();
+  initVoices();
+  initResizer();
+  initSelectionHandlers();
+  initKeyboardShortcuts();
+  renderAll();
+}
+
+function loadVocab() {
+  try {
+    const raw = localStorage.getItem(VOCAB_STORAGE_KEY);
+    state.vocab = raw ? JSON.parse(raw) : [];
+  } catch (e) { state.vocab = []; }
+  updateVocabBadge();
+}
+function saveVocab() {
+  try { localStorage.setItem(VOCAB_STORAGE_KEY, JSON.stringify(state.vocab)); } catch (e) {}
+  updateVocabBadge();
+}
+function updateVocabBadge() {
+  document.getElementById('vocab-count').textContent = state.vocab.length;
+}
+
+function loadTtsPrefs() {
+  try {
+    const raw = localStorage.getItem(TTS_PREFS_KEY);
+    if (raw) {
+      const p = JSON.parse(raw);
+      state.ttsPrefs.voiceName = p.voiceName || '';
+      state.ttsPrefs.rate = Number(p.rate) || 0.95;
+    }
+  } catch (e) {}
+  const rateEl = document.getElementById('tts-rate');
+  if (rateEl) {
+    rateEl.value = state.ttsPrefs.rate;
+    document.getElementById('tts-rate-val').textContent = state.ttsPrefs.rate.toFixed(2) + 'x';
+  }
+}
+function saveTtsPrefs() {
+  const sel = document.getElementById('tts-voice');
+  if (sel) state.ttsPrefs.voiceName = sel.value;
+  try { localStorage.setItem(TTS_PREFS_KEY, JSON.stringify(state.ttsPrefs)); } catch (e) {}
+}
+function updateTtsRate(val) {
+  state.ttsPrefs.rate = parseFloat(val) || 0.95;
+  document.getElementById('tts-rate-val').textContent = state.ttsPrefs.rate.toFixed(2) + 'x';
+  saveTtsPrefs();
+}
+
+function initVoices() {
+  const sel = document.getElementById('tts-voice');
+  const populate = () => {
+    if (!('speechSynthesis' in window)) {
+      sel.innerHTML = '<option value="">TTS unavailable in this browser</option>';
+      return;
+    }
+    const voices = speechSynthesis.getVoices() || [];
+    const enVoices = voices.filter(v => /^en/i.test(v.lang));
+    const list = enVoices.length ? enVoices : voices;
+    sel.innerHTML = '<option value="">Auto English (Default)</option>' +
+      list.map(v => `<option value="${escapeAttr(v.name)}">${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`).join('');
+    if (state.ttsPrefs.voiceName) sel.value = state.ttsPrefs.voiceName;
+  };
+  populate();
+  if ('speechSynthesis' in window && speechSynthesis.onvoiceschanged !== undefined) {
+    speechSynthesis.onvoiceschanged = populate;
+  }
+}
+
+function speakText(text) {
+  const clean = (text || '').trim().replace(/\s+/g, ' ');
+  if (!clean) return;
+  if (!('speechSynthesis' in window)) {
+    showToast('Speech is unavailable here. Please open this page in Chrome or Safari.');
+    return;
+  }
+  try {
+    speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(clean);
+    utter.lang = 'en-US';
+    utter.rate = state.ttsPrefs.rate || 0.95;
+    const voices = speechSynthesis.getVoices() || [];
+    if (state.ttsPrefs.voiceName) {
+      const found = voices.find(v => v.name === state.ttsPrefs.voiceName);
+      if (found) utter.voice = found;
+    } else {
+      const pref = voices.find(v => v.lang === 'en-US') || voices.find(v => /^en/i.test(v.lang));
+      if (pref) utter.voice = pref;
+    }
+    utter.onerror = () => showToast('Audio playback blocked — open in Chrome/Safari outside Zalo/Messenger.');
+    speechSynthesis.speak(utter);
+  } catch (e) {
+    showToast('Could not play audio. Open in Chrome or Safari.');
+  }
+}
+
+// ===== RESIZER =====
+function loadSplitRatio() {
+  try {
+    const saved = localStorage.getItem(SPLIT_STORAGE_KEY);
+    if (saved) document.documentElement.style.setProperty('--left-ratio', saved);
+  } catch (e) {}
+}
+function initResizer() {
+  const resizer = document.getElementById('resizer');
+  const ws = document.getElementById('workspace');
+  let dragging = false;
+  const start = (e) => {
+    dragging = true;
+    resizer.classList.add('dragging');
+    e.preventDefault();
+  };
+  const move = (e) => {
+    if (!dragging) return;
+    const rect = ws.getBoundingClientRect();
+    const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+    let pct = ((clientX - rect.left) / rect.width) * 100;
+    pct = Math.max(48, Math.min(78, pct));
+    const val = pct.toFixed(1) + '%';
+    document.documentElement.style.setProperty('--left-ratio', val);
+    try { localStorage.setItem(SPLIT_STORAGE_KEY, val); } catch (err) {}
+  };
+  const stop = () => {
+    if (!dragging) return;
+    dragging = false;
+    resizer.classList.remove('dragging');
+  };
+  resizer.addEventListener('mousedown', start);
+  resizer.addEventListener('touchstart', start, { passive: false });
+  window.addEventListener('mousemove', move);
+  window.addEventListener('touchmove', move, { passive: false });
+  window.addEventListener('mouseup', stop);
+  window.addEventListener('touchend', stop);
+}
+
+// ===== MODE / VIEW / FILTERS =====
+function setMode(mode) {
+  state.mode = mode;
+  document.body.classList.toggle('mode-practice', mode === 'practice');
+  document.body.classList.toggle('mode-test', mode === 'test');
+  document.getElementById('btn-mode-practice').classList.toggle('active', mode === 'practice');
+  const testBtn = document.getElementById('btn-mode-test');
+  testBtn.classList.toggle('active', mode === 'test');
+  testBtn.classList.toggle('test-active', mode === 'test');
+
+  if (mode === 'test') {
+    if (state.filter === 'wrong' || state.filter === 'correct') state.filter = 'all';
+    if (!state.testSubmitted && !state.timerRunning) startTimer();
+    if (!state.testStartedAt) state.testStartedAt = Date.now();
+  } else {
+    pauseTimer();
+  }
+  state.focusIndex = 0;
+  renderAll();
+}
+
+function setView(view) {
+  state.view = view;
+  document.getElementById('btn-view-full').classList.toggle('active', view === 'full');
+  document.getElementById('btn-view-focus').classList.toggle('active', view === 'focus');
+  renderQuestions();
+}
+
+function setPart(part) {
+  state.part = part;
+  document.querySelectorAll('#part-tabs .chip').forEach(c => c.classList.toggle('active', c.dataset.part === part));
+  state.focusIndex = 0;
+  renderQuestions();
+}
+
+function setFilter(filter) {
+  state.filter = filter;
+  document.querySelectorAll('#filter-tabs .chip').forEach(c => c.classList.toggle('active', c.dataset.filter === filter));
+  state.focusIndex = 0;
+  renderQuestions();
+}
+
+function toggleGlobalVi() {
+  if (state.mode === 'test') return;
+  state.globalVi = !state.globalVi;
+  const btn = document.getElementById('btn-global-vi');
+  btn.textContent = state.globalVi ? 'VI: On' : 'VI: Off';
+  btn.classList.toggle('active', state.globalVi);
+  renderQuestions();
+}
+
+function toggleItemVi(qid) {
+  if (state.mode === 'test') return;
+  state.viOpen[qid] = !state.viOpen[qid];
+  renderQuestions();
+}
+
+function toggleFlag(qid) {
+  if (state.flagged[qid]) delete state.flagged[qid];
+  else state.flagged[qid] = true;
+  renderAll();
+}
+
+function reviewWrong() {
+  setMode('practice');
+  setPart('all');
+  setFilter('wrong');
+  const wrongs = getFilteredQuestions();
+  if (!wrongs.length) showToast('No wrong answers to review yet.');
+}
+
+function resetPractice() {
+  if (!confirm('Reset all Practice answers and flags? (Your Vocabulary Notebook is kept.)')) return;
+  state.practiceAns = {};
+  state.practiceChecked = {};
+  state.flagged = {};
+  state.viOpen = {};
+  state.filter = 'all';
+  state.focusIndex = 0;
+  document.querySelectorAll('#filter-tabs .chip').forEach(c => c.classList.toggle('active', c.dataset.filter === 'all'));
+  renderAll();
+  showToast('Practice progress cleared.');
+}
+
+// ===== TIMER =====
+function startTimer() {
+  if (state.timerHandle) clearInterval(state.timerHandle);
+  state.timerRunning = true;
+  document.getElementById('btn-timer-toggle').textContent = 'Pause';
+  state.timerHandle = setInterval(() => {
+    if (state.timerSec <= 0) {
+      pauseTimer();
+      showToast('Time is up! Submitting test automatically...');
+      finalizeTestSubmission();
+      return;
+    }
+    state.timerSec--;
+    updateTimerDisplay();
+  }, 1000);
+  updateTimerDisplay();
+}
+function pauseTimer() {
+  state.timerRunning = false;
+  if (state.timerHandle) { clearInterval(state.timerHandle); state.timerHandle = null; }
+  const btn = document.getElementById('btn-timer-toggle');
+  if (btn) btn.textContent = 'Start';
+}
+function toggleTimer() {
+  if (state.testSubmitted) return;
+  if (state.timerRunning) pauseTimer();
+  else startTimer();
+}
+function updateTimerDisplay() {
+  const m = Math.floor(state.timerSec / 60);
+  const s = state.timerSec % 60;
+  document.getElementById('timer-display').textContent = String(m).padStart(2,'0') + ':' + String(s).padStart(2,'0');
+  const chip = document.getElementById('timer-chip');
+  chip.classList.toggle('warn', state.timerSec <= 300 && state.timerSec > 60);
+  chip.classList.toggle('crit', state.timerSec <= 60);
+}
+
+// ===== FILTERING =====
+function getAnsMap() {
+  return state.mode === 'test' ? state.testAns : state.practiceAns;
+}
+function isGraded(qid) {
+  if (state.mode === 'test') return state.testSubmitted;
+  return !!state.practiceChecked[qid];
+}
+function getFilteredQuestions() {
+  const ans = getAnsMap();
+  return QUESTIONS.filter(q => {
+    if (state.part !== 'all' && q.section !== state.part) return false;
+    if (state.filter === 'unanswered' && ans[q.id] !== undefined) return false;
+    if (state.filter === 'flagged' && !state.flagged[q.id]) return false;
+    if (state.filter === 'wrong' && !(isGraded(q.id) && ans[q.id] !== undefined && ans[q.id] !== q.ans)) return false;
+    if (state.filter === 'correct' && !(isGraded(q.id) && ans[q.id] === q.ans)) return false;
+    return true;
+  });
+}
+
+// ===== RENDER =====
+function renderAll() {
+  renderQuestions();
+  renderOMR();
+  renderStats();
+  updateTimerDisplay();
+}
+
+function renderQuestions() {
+  const container = document.getElementById('questions-container');
+  const focusNav = document.getElementById('focus-nav');
+  const list = getFilteredQuestions();
+
+  if (!list.length) {
+    container.innerHTML = `<div style="text-align:center; padding:42px 20px; color:var(--muted);">
+      <div style="font-size:15px; font-weight:700; color:var(--ink);">No questions match this filter.</div>
+      <div style="margin-top:8px;"><button class="btn btn-sm" onclick="setPart('all'); setFilter('all');">Show All 50 Questions</button></div>
+    </div>`;
+    focusNav.classList.remove('show');
+    return;
+  }
+
+  let toRender = list;
+  if (state.view === 'focus') {
+    if (state.focusIndex >= list.length) state.focusIndex = list.length - 1;
+    if (state.focusIndex < 0) state.focusIndex = 0;
+    toRender = [list[state.focusIndex]];
+    state.activeQid = toRender[0].id;
+    focusNav.classList.add('show');
+    document.getElementById('focus-counter').textContent = `${state.focusIndex + 1} / ${list.length} (Q${toRender[0].id})`;
+    document.getElementById('btn-prev').disabled = state.focusIndex === 0;
+    document.getElementById('btn-next').disabled = state.focusIndex >= list.length - 1;
+  } else {
+    focusNav.classList.remove('show');
+  }
+
+  const ans = getAnsMap();
+  let lastPart = '';
+  let html = '';
+
+  toRender.forEach(q => {
+    if (state.view === 'full' && q.section !== lastPart) {
+      lastPart = q.section;
+      const pNum = parseInt(q.section.replace('Part ',''), 10);
+      const start = (pNum - 1) * 10 + 1;
+      html += `<div class="part-divider"><span>${q.section}</span><span class="p-tag">Q${start}–Q${start+9}</span></div>`;
+    }
+
+    const picked = ans[q.id];
+    const graded = isGraded(q.id);
+    const isOk = graded && picked === q.ans;
+    const isBad = graded && picked !== undefined && picked !== q.ans;
+    const showVi = state.mode === 'practice' && (state.globalVi || !!state.viOpen[q.id]);
+    const isShort = q.opts.every(o => o.length <= 16);
+
+    const cardClasses = ['q-card'];
+    if (isOk) cardClasses.push('is-correct');
+    if (isBad) cardClasses.push('is-wrong');
+    if (state.flagged[q.id]) cardClasses.push('is-flagged');
+
+    const statusBadge = graded
+      ? (isOk ? '<span class="q-status-tag ok">Correct</span>'
+          : (picked === undefined ? '<span class="q-status-tag bad">Skipped</span>' : '<span class="q-status-tag bad">Wrong</span>'))
+      : '';
+
+    const optsHtml = q.opts.map((opt, idx) => {
+      const cls = ['opt-btn'];
+      if (graded) {
+        if (idx === q.ans) cls.push('correct');
+        else if (picked === idx) cls.push('wrong');
+      } else if (picked === idx) {
+        cls.push('selected');
+      }
+      return `<button type="button" class="${cls.join(' ')}" onclick="selectOption(${q.id}, ${idx})">
+        <span class="opt-letter">${LETTERS[idx]}</span>
+        <span class="opt-text-wrap">
+          <span class="hl-scope">${escapeHtml(opt)}</span>
+          <span class="opt-vi ${showVi ? 'show' : ''}">${escapeHtml(q.viOpts[idx])}</span>
+        </span>
+      </button>`;
+    }).join('');
+
+    const showExp = (state.mode === 'practice' && graded) || (state.mode === 'test' && state.testSubmitted);
+    const collocHtml = q.colloc.map(([en, vi]) => `
+      <div class="note-item">
+        <span><b>${escapeHtml(en)}</b> — ${escapeHtml(vi)}</span>
+        <span class="note-item-btns">
+          <button class="mini-act" title="Pronounce" onclick="speakText(${jsStr(en)})">Play</button>
+          <button class="mini-act" title="Save to Vocab Notebook" onclick="addVocabEntry(${jsStr(en)}, ${jsStr(vi)}, ${q.id})">+</button>
+        </span>
+      </div>`).join('');
+
+    const vocabHtml = q.vocab.map(([en, vi]) => `
+      <div class="note-item">
+        <span><b>${escapeHtml(en)}</b> — ${escapeHtml(vi)}</span>
+        <span class="note-item-btns">
+          <button class="mini-act" title="Pronounce" onclick="speakText(${jsStr(en.replace(/\s*\([^)]*\)/g,''))})">Play</button>
+          <button class="mini-act" title="Save to Vocab Notebook" onclick="addVocabEntry(${jsStr(en)}, ${jsStr(vi)}, ${q.id})">+</button>
+        </span>
+      </div>`).join('');
+
+    const manualCheckBtn = (state.mode === 'practice' && !state.autoGrade && !graded && picked !== undefined)
+      ? `<button class="icon-btn" style="background:var(--emerald);color:#fff;border-color:var(--ink);" onclick="checkQuestion(${q.id})">Check</button>`
+      : '';
+
+    html += `<article class="${cardClasses.join(' ')}" id="q-card-${q.id}" data-qid="${q.id}">
+      <div class="q-head">
+        <div class="q-meta">
+          <span class="q-num">Q${String(q.id).padStart(2,'0')}</span>
+          <span class="q-part-badge">${q.section}</span>
+          ${statusBadge}
+        </div>
+        <div class="q-actions">
+          ${manualCheckBtn}
+          <button class="icon-btn only-practice ${showVi ? 'vi-on' : ''}" onclick="toggleItemVi(${q.id})" title="Toggle Vietnamese translation">VI</button>
+          <button class="icon-btn ${state.flagged[q.id] ? 'flagged' : ''}" onclick="toggleFlag(${q.id})" title="Flag for review">${state.flagged[q.id] ? 'Flagged' : 'Flag'}</button>
+        </div>
+      </div>
+      <div class="q-stem hl-scope">${q.stem}</div>
+      <div class="vi-stem ${showVi ? 'show' : ''}">${q.viStem}</div>
+      <div class="opts-grid ${isShort ? 'short-opts' : ''}">${optsHtml}</div>
+      <div class="exp-panel ${showExp ? 'show' : ''}">
+        <div class="exp-box"><strong>Answer: ${LETTERS[q.ans]}</strong> — ${escapeHtml(q.exp)}</div>
+        <div class="trap-box"><span class="trap-tag">[TRAP]</span>${escapeHtml(q.trap)}</div>
+        <div class="notes-grid">
+          <div class="note-box"><div class="note-title">Collocations / Idioms</div>${collocHtml}</div>
+          <div class="note-box"><div class="note-title">Key Vocabulary</div>${vocabHtml}</div>
+        </div>
+      </div>
+    </article>`;
+  });
+
+  container.innerHTML = html;
+}
+
+function renderOMR() {
+  const grid = document.getElementById('omr-grid');
+  const ans = getAnsMap();
+  grid.innerHTML = QUESTIONS.map(q => {
+    const picked = ans[q.id];
+    const graded = isGraded(q.id);
+    const bubbles = LETTERS.map((L, idx) => {
+      const cls = ['bubble'];
+      if (graded) {
+        if (idx === q.ans) cls.push('ok');
+        else if (picked === idx) cls.push('bad');
+      } else if (picked === idx) {
+        cls.push('picked');
+      }
+      return `<button type="button" class="${cls.join(' ')}" onclick="event.stopPropagation(); selectOption(${q.id}, ${idx}, true)" title="Q${q.id} - ${L}">${L}</button>`;
+    }).join('');
+
+    return `<div class="omr-row ${state.activeQid === q.id ? 'active-q' : ''} ${state.flagged[q.id] ? 'is-flagged' : ''}" onclick="jumpToQuestion(${q.id})">
+      <span class="omr-qnum">${String(q.id).padStart(2,'0')}</span>
+      <span class="omr-bubbles">${bubbles}</span>
+    </div>`;
+  }).join('');
+}
+
+function renderStats() {
+  const ans = getAnsMap();
+  let done = 0, ok = 0, bad = 0;
+  QUESTIONS.forEach(q => {
+    if (ans[q.id] !== undefined) done++;
+    if (isGraded(q.id)) {
+      if (ans[q.id] === q.ans) ok++;
+      else if (ans[q.id] !== undefined) bad++;
+    }
+  });
+  document.getElementById('st-done').textContent = `${done}/50`;
+  if (state.mode === 'test' && !state.testSubmitted) {
+    const flaggedCount = Object.keys(state.flagged).length;
+    document.getElementById('st-ok').textContent = flaggedCount;
+    document.getElementById('lbl-ok').textContent = 'Flagged';
+    document.getElementById('st-bad').textContent = 50 - done;
+    document.getElementById('lbl-bad').textContent = 'Left';
+    document.getElementById('st-acc').textContent = Math.round((done / 50) * 100) + '%';
+    document.getElementById('lbl-acc').textContent = 'Done';
+  } else {
+    document.getElementById('st-ok').textContent = ok;
+    document.getElementById('lbl-ok').textContent = 'Correct';
+    document.getElementById('st-bad').textContent = bad;
+    document.getElementById('lbl-bad').textContent = 'Wrong';
+    const acc = (ok + bad) > 0 ? Math.round((ok / (ok + bad)) * 100) : 0;
+    document.getElementById('st-acc').textContent = state.testSubmitted ? (ok * 0.2).toFixed(1) : (acc + '%');
+    document.getElementById('lbl-acc').textContent = state.testSubmitted ? '/ 10.0' : 'Accuracy';
+  }
+}
+
+function selectOption(qid, optIdx, fromOmr = false) {
+  if (!fromOmr) {
+    const sel = window.getSelection();
+    if (sel && !sel.isCollapsed && sel.toString().trim().length > 0) return;
+  }
+  if (state.mode === 'test' && state.testSubmitted) return;
+  state.activeQid = qid;
+  if (state.mode === 'test') {
+    state.testAns[qid] = optIdx;
+  } else {
+    state.practiceAns[qid] = optIdx;
+    if (state.autoGrade) state.practiceChecked[qid] = true;
+  }
+  if (fromOmr) jumpToQuestion(qid, true);
+  else {
+    renderQuestions();
+    renderOMR();
+    renderStats();
+  }
+}
+
+function checkQuestion(qid) {
+  state.practiceChecked[qid] = true;
+  renderAll();
+}
+
+function jumpToQuestion(qid, skipRedraw = false) {
+  state.activeQid = qid;
+  if (state.part !== 'all') {
+    const qObj = QUESTIONS.find(q => q.id === qid);
+    if (qObj && qObj.section !== state.part) setPart('all');
+  }
+  if (state.view === 'focus') {
+    const list = getFilteredQuestions();
+    let idx = list.findIndex(q => q.id === qid);
+    if (idx === -1) {
+      state.filter = 'all';
+      document.querySelectorAll('#filter-tabs .chip').forEach(c => c.classList.toggle('active', c.dataset.filter === 'all'));
+      idx = getFilteredQuestions().findIndex(q => q.id === qid);
+    }
+    state.focusIndex = Math.max(0, idx);
+    renderAll();
+    return;
+  }
+  renderAll();
+  const el = document.getElementById(`q-card-${qid}`);
+  if (el) {
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    el.classList.add('focus-highlight');
+    setTimeout(() => el.classList.remove('focus-highlight'), 900);
+  }
+}
+
+function moveFocus(delta) {
+  const list = getFilteredQuestions();
+  state.focusIndex = Math.max(0, Math.min(list.length - 1, state.focusIndex + delta));
+  renderQuestions();
+  renderOMR();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function initKeyboardShortcuts() {
+  window.addEventListener('keydown', (e) => {
+    if (['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)) return;
+    if (state.view === 'focus') {
+      if (e.key === 'ArrowRight') moveFocus(1);
+      else if (e.key === 'ArrowLeft') moveFocus(-1);
+      else if (['a','b','c','d','A','B','C','D'].includes(e.key)) {
+        const idx = 'abcd'.indexOf(e.key.toLowerCase());
+        const list = getFilteredQuestions();
+        if (list[state.focusIndex]) selectOption(list[state.focusIndex].id, idx);
+      }
+    }
+  });
+}
+
+// ===== TEST SUBMISSION & ANALYTICS =====
+function promptSubmitTest() {
+  if (state.testSubmitted) {
+    openModal('result-modal');
+    return;
+  }
+  const done = Object.keys(state.testAns).length;
+  const left = 50 - done;
+  const flagged = Object.keys(state.flagged).length;
+  document.getElementById('confirm-msg').innerHTML = `
+    You have answered <b>${done} / 50</b> questions${left ? ` (<b>${left}</b> unanswered)` : ''}${flagged ? ` and flagged <b>${flagged}</b>` : ''}.
+    <br/><br/>Submit now to view your score, SVG chart, part-by-part breakdown, and detailed explanations?`;
+  openModal('confirm-modal');
+}
+
+function finalizeTestSubmission() {
+  closeModal('confirm-modal');
+  pauseTimer();
+  state.testSubmitted = true;
+
+  let correct = 0, wrong = 0, skipped = 0;
+  const partStats = {};
+  PARTS.forEach(p => partStats[p] = { ok: 0, bad: 0, skip: 0, total: 10 });
+
+  QUESTIONS.forEach(q => {
+    const pick = state.testAns[q.id];
+    if (pick === undefined) { skipped++; partStats[q.section].skip++; }
+    else if (pick === q.ans) { correct++; partStats[q.section].ok++; }
+    else { wrong++; partStats[q.section].bad++; }
+  });
+
+  const elapsedSec = EXAM_DURATION_SEC - state.timerSec;
+  const score10 = (correct * 0.2).toFixed(1);
+  const acc = (correct + wrong) ? Math.round((correct / (correct + wrong)) * 100) : 0;
+
+  state.lastSubmission = {
+    name: document.getElementById('cand-name').value.trim() || 'Student',
+    cls: document.getElementById('cand-class').value.trim() || '—',
+    id: document.getElementById('cand-id').value.trim() || '—',
+    submittedAt: new Date().toLocaleString('en-GB'),
+    elapsed: `${Math.floor(elapsedSec/60)}m ${String(elapsedSec%60).padStart(2,'0')}s`,
+    correct, wrong, skipped, score10, acc, partStats
+  };
+
+  renderSubmissionModal();
+  renderAll();
+  openModal('result-modal');
+}
+
+function buildDonutSvg(correct, wrong, skipped, total = 50, size = 148) {
+  const r = 54, cx = 74, cy = 74, c = 2 * Math.PI * r;
+  const lOk = (correct / total) * c;
+  const lBad = (wrong / total) * c;
+  const lSkip = (skipped / total) * c;
+  return `<svg width="${size}" height="${size}" viewBox="0 0 148 148" aria-label="Score chart">
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#E5E0D4" stroke-width="20" />
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#10B981" stroke-width="20"
+      stroke-dasharray="${lOk} ${c}" stroke-dashoffset="0" transform="rotate(-90 ${cx} ${cy})" />
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#DC2626" stroke-width="20"
+      stroke-dasharray="${lBad} ${c}" stroke-dashoffset="${-lOk}" transform="rotate(-90 ${cx} ${cy})" />
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="#9CA3AF" stroke-width="20"
+      stroke-dasharray="${lSkip} ${c}" stroke-dashoffset="${-(lOk+lBad)}" transform="rotate(-90 ${cx} ${cy})" />
+    <text x="${cx}" y="${cy - 4}" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="22" font-weight="700" fill="#15171E">${(correct*0.2).toFixed(1)}</text>
+    <text x="${cx}" y="${cy + 14}" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.5" font-weight="600" fill="#5C6274">/ 10.0 pts</text>
+  </svg>`;
+}
+
+function renderSubmissionModal() {
+  const s = state.lastSubmission;
+  if (!s) return;
+  const rows = PARTS.map(p => {
+    const d = s.partStats[p];
+    return `<tr><td><b>${p}</b></td><td class="c-ok">${d.ok}</td><td class="c-bad">${d.bad}</td><td>${d.skip}</td><td><b>${d.ok}/${d.total}</b></td></tr>`;
+  }).join('');
+
+  document.getElementById('result-body').innerHTML = `
+    <div class="result-hero">
+      ${buildDonutSvg(s.correct, s.wrong, s.skipped)}
+      <div class="kpi-grid">
+        <div class="kpi-box"><div class="big c-ok">${s.correct}/50</div><div class="lbl">Correct</div></div>
+        <div class="kpi-box"><div class="big c-bad">${s.wrong}</div><div class="lbl">Wrong</div></div>
+        <div class="kpi-box"><div class="big">${s.skipped}</div><div class="lbl">Skipped</div></div>
+        <div class="kpi-box"><div class="big c-blue">${s.acc}%</div><div class="lbl">Accuracy</div></div>
+      </div>
+    </div>
+    <div style="font-size:12.5px; margin-bottom:10px; background:var(--surface); border:1px solid var(--line); padding:8px 10px; border-radius:6px;">
+      <b>Candidate:</b> ${escapeHtml(s.name)} &nbsp;|&nbsp; <b>Class:</b> ${escapeHtml(s.cls)} &nbsp;|&nbsp; <b>ID:</b> ${escapeHtml(s.id)} &nbsp;|&nbsp; <b>Time:</b> ${s.elapsed}
+    </div>
+    <table class="part-table">
+      <thead><tr><th>Section</th><th>Correct</th><th>Wrong</th><th>Skipped</th><th>Raw Score</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+    <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center;">
+      <button class="btn btn-emerald" onclick="printSubmissionPdf()">Export Submission PDF</button>
+      <button class="btn btn-coral" onclick="closeModal('result-modal'); setPart('all'); setFilter('wrong');">Review Wrong</button>
+      <button class="btn btn-amber" onclick="retakeTest()">Retake Test</button>
+    </div>`;
+}
+
+function retakeTest() {
+  closeModal('result-modal');
+  state.testAns = {};
+  state.testSubmitted = false;
+  state.lastSubmission = null;
+  state.timerSec = EXAM_DURATION_SEC;
+  state.testStartedAt = Date.now();
+  state.filter = 'all';
+  state.focusIndex = 0;
+  startTimer();
+  renderAll();
+  showToast('New test attempt started (45:00).');
+}
+
+// ===== HIGHLIGHTER + PARTIAL ERASER =====
+function pickHlColor(n) {
+  state.activeHlColor = n;
+  state.eraserMode = false;
+  document.body.classList.remove('eraser-mode');
+  document.getElementById('btn-eraser').classList.remove('active');
+  document.querySelectorAll('.swatch').forEach(s => s.classList.toggle('active', Number(s.dataset.hl) === n));
+}
+
+function toggleEraser() {
+  state.eraserMode = !state.eraserMode;
+  document.body.classList.toggle('eraser-mode', state.eraserMode);
+  document.getElementById('btn-eraser').classList.toggle('active', state.eraserMode);
+  if (state.eraserMode) showToast('Eraser active: click any single highlight to remove just that mark.');
+}
+
+function unwrapMark(markEl) {
+  const parent = markEl.parentNode;
+  if (!parent) return;
+  while (markEl.firstChild) parent.insertBefore(markEl.firstChild, markEl);
+  parent.removeChild(markEl);
+  parent.normalize();
+}
+
+function clearAllHighlights() {
+  const marks = document.querySelectorAll('#questions-container mark.hl');
+  if (!marks.length) { showToast('No highlights to clear.'); return; }
+  marks.forEach(unwrapMark);
+  showToast(`Cleared ${marks.length} highlight(s).`);
+}
+
+function initSelectionHandlers() {
+  const container = document.getElementById('questions-container');
+  const popup = document.getElementById('sel-popup');
+
+  container.addEventListener('click', (e) => {
+    const mark = e.target.closest('mark.hl');
+    if (mark && (state.eraserMode || e.altKey)) {
+      e.preventDefault();
+      e.stopPropagation();
+      unwrapMark(mark);
+      showToast('Removed highlight.');
+    }
+  }, true);
+
+  document.addEventListener('mouseup', (e) => {
+    if (e.target.closest('#sel-popup')) return;
+    if (state.eraserMode) { popup.classList.remove('show'); return; }
+    setTimeout(() => {
+      const sel = window.getSelection();
+      if (!sel || sel.isCollapsed || !sel.rangeCount) { popup.classList.remove('show'); return; }
+      const text = sel.toString().trim();
+      if (!text || text.length < 1) { popup.classList.remove('show'); return; }
+      const range = sel.getRangeAt(0);
+      const ancestor = range.commonAncestorContainer.nodeType === 1 ? range.commonAncestorContainer : range.commonAncestorContainer.parentElement;
+      if (!ancestor || !ancestor.closest('#questions-container')) { popup.classList.remove('show'); return; }
+
+      const card = ancestor.closest('.q-card');
+      state.lastSelectionText = text;
+      state.lastSelectionQid = card ? Number(card.dataset.qid) : null;
+      state.lastSelectionRange = range.cloneRange();
+
+      const rect = range.getBoundingClientRect();
+      popup.style.left = Math.max(8, Math.min(window.innerWidth - 280, rect.left + rect.width / 2 - 125)) + 'px';
+      popup.style.top = Math.max(8, rect.top - 44) + 'px';
+      popup.classList.add('show');
+    }, 10);
+  });
+
+  window.addEventListener('scroll', () => popup.classList.remove('show'), { passive: true });
+}
+
+function applySelectionHighlight(e, colorIdx) {
+  e.preventDefault();
+  const range = state.lastSelectionRange;
+  const popup = document.getElementById('sel-popup');
+  if (!range) { popup.classList.remove('show'); return; }
+  try {
+    const mark = document.createElement('mark');
+    mark.className = `hl hl-${colorIdx}`;
+    mark.title = 'Click with Eraser (or Alt+Click) to remove';
+    try {
+      range.surroundContents(mark);
+    } catch (err) {
+      const frag = range.extractContents();
+      mark.appendChild(frag);
+      range.insertNode(mark);
+    }
+    window.getSelection().removeAllRanges();
+  } catch (err) {
+    showToast('Select text within a single sentence or option to highlight.');
+  }
+  popup.classList.remove('show');
+}
+
+function speakSelectedText(e) {
+  e.preventDefault();
+  speakText(state.lastSelectionText);
+  document.getElementById('sel-popup').classList.remove('show');
+}
+
+function saveSelectedVocab(e) {
+  e.preventDefault();
+  if (state.lastSelectionText) {
+    addVocabEntry(state.lastSelectionText, '', state.lastSelectionQid);
+  }
+  window.getSelection().removeAllRanges();
+  document.getElementById('sel-popup').classList.remove('show');
+}
+
+// ===== VOCABULARY NOTEBOOK =====
+function openVocabDrawer() {
+  document.getElementById('vocab-drawer').classList.add('show');
+  renderVocabList();
+}
+function closeVocabDrawer() { document.getElementById('vocab-drawer').classList.remove('show'); }
+
+function addVocabEntry(term, note = '', qid = null) {
+  const cleanTerm = (term || '').trim();
+  if (!cleanTerm) return;
+  const exists = state.vocab.find(v => v.term.toLowerCase() === cleanTerm.toLowerCase());
+  if (exists) {
+    if (note && !exists.note) { exists.note = note; saveVocab(); }
+    showToast(`"${cleanTerm}" is already in your Vocabulary Notebook.`);
+    return;
+  }
+  state.vocab.unshift({
+    id: Date.now() + Math.random(),
+    term: cleanTerm,
+    note: note.trim(),
+    qid: qid,
+    savedAt: new Date().toLocaleDateString('en-GB')
+  });
+  saveVocab();
+  if (document.getElementById('vocab-drawer').classList.contains('show')) renderVocabList();
+  showToast(`Saved "${cleanTerm}" to Vocabulary Notebook.`);
+}
+
+function manualAddVocab() {
+  const t = document.getElementById('vocab-add-term');
+  const n = document.getElementById('vocab-add-note');
+  if (!t.value.trim()) { t.focus(); return; }
+  addVocabEntry(t.value, n.value, null);
+  t.value = ''; n.value = '';
+  renderVocabList();
+}
+
+function deleteVocab(idx) {
+  state.vocab.splice(idx, 1);
+  saveVocab();
+  renderVocabList();
+}
+
+function clearVocab() {
+  if (!state.vocab.length) return;
+  if (!confirm('Clear all saved vocabulary for Exam Code 003?')) return;
+  state.vocab = [];
+  saveVocab();
+  renderVocabList();
+}
+
+function renderVocabList() {
+  const q = (document.getElementById('vocab-search').value || '').toLowerCase();
+  const box = document.getElementById('vocab-list');
+  const items = state.vocab.filter(v => !q || v.term.toLowerCase().includes(q) || (v.note||'').toLowerCase().includes(q));
+  if (!items.length) {
+    box.innerHTML = `<div style="text-align:center; padding:30px 10px; color:var(--muted); font-size:13px;">No saved vocabulary yet.<br/>Select any word in a question and tap <b>+ Vocab</b>, or click <b>+</b> inside explanations.</div>`;
+    return;
+  }
+  box.innerHTML = items.map(v => {
+    const realIdx = state.vocab.indexOf(v);
+    return `<div class="vocab-item">
+      <div class="vocab-item-top">
+        <span class="vocab-term">${escapeHtml(v.term)} ${v.qid ? `<span class="vocab-qbadge">Q${v.qid}</span>` : ''}</span>
+        <span style="display:flex; gap:4px;">
+          <button class="mini-act" onclick="speakText(${jsStr(v.term)})">Play</button>
+          <button class="mini-act" style="color:var(--danger);" onclick="deleteVocab(${realIdx})">Del</button>
+        </span>
+      </div>
+      <div class="vocab-note">${v.note ? escapeHtml(v.note) : '<em>No note yet</em>'} · ${escapeHtml(v.savedAt || '')}</div>
+    </div>`;
+  }).join('');
+}
+
+function triggerDownload(filename, content, mime) {
+  const blob = new Blob([content], { type: mime });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = filename;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+}
+
+function exportVocabTxt() {
+  if (!state.vocab.length) { showToast('Vocabulary Notebook is empty.'); return; }
+  const lines = [
+    'ENGLISH SYNONYMS PRACTICE — CODE 003 | VOCABULARY NOTEBOOK',
+    'Abhiuyen - Practice makes perfect',
+    '='.repeat(58),
+    ...state.vocab.map((v, i) => `${i+1}. ${v.term}${v.qid ? ` [Q${v.qid}]` : ''}${v.note ? ` — ${v.note}` : ''}`)
+  ];
+  triggerDownload('Synonyms_Code003_Vocab.txt', lines.join('\n'), 'text/plain;charset=utf-8');
+}
+
+function exportVocabCsv() {
+  if (!state.vocab.length) { showToast('Vocabulary Notebook is empty.'); return; }
+  const esc = s => '"' + String(s || '').replace(/"/g, '""') + '"';
+  const rows = [
+    ['No', 'Term', 'Meaning/Note', 'Question', 'Saved Date'].join(','),
+    ...state.vocab.map((v, i) => [i+1, esc(v.term), esc(v.note), v.qid ? `Q${v.qid}` : '', esc(v.savedAt)].join(','))
+  ];
+  triggerDownload('Synonyms_Code003_Vocab.csv', '\uFEFF' + rows.join('\n'), 'text/csv;charset=utf-8');
+}
+
+// ===== PRINT PDF VIEWS =====
+function buildQuickKeyTable(userAns = null) {
+  let html = '<table class="p-key-grid"><tbody>';
+  for (let r = 0; r < 5; r++) {
+    html += '<tr>';
+    for (let c = 0; c < 10; c++) {
+      const q = QUESTIONS[r * 10 + c];
+      const key = LETTERS[q.ans];
+      if (userAns) {
+        const pick = userAns[q.id];
+        const ok = pick === q.ans;
+        const mark = pick === undefined ? '—' : LETTERS[pick];
+        html += `<td style="background:${ok ? '#E6F8F1' : '#FEECEC'}">${q.id}: <b>${mark}</b>${ok ? '' : '/' + key}</td>`;
+      } else {
+        html += `<td>${q.id}. <b>${key}</b></td>`;
+      }
+    }
+    html += '</tr>';
+  }
+  return html + '</tbody></table>';
+}
+
+function runPrint(docTitle, htmlContent) {
+  const prevTitle = document.title;
+  document.getElementById('print-area').innerHTML = htmlContent;
+  document.title = docTitle;
+  setTimeout(() => {
+    window.print();
+    setTimeout(() => { document.title = prevTitle; }, 400);
+  }, 80);
+}
+
+function printAnswerKey() {
+  const cards = QUESTIONS.map(q => {
+    const opts = q.opts.map((o, idx) => `<div class="${idx === q.ans ? 'ans-ok' : ''}">${LETTERS[idx]}. ${escapeHtml(o)}</div>`).join('');
+    const colloc = q.colloc.map(([e,v]) => `<b>${escapeHtml(e)}</b> (${escapeHtml(v)})`).join(' · ');
+    const vocab = q.vocab.map(([e,v]) => `<b>${escapeHtml(e)}</b> (${escapeHtml(v)})`).join(' · ');
+    return `<div class="p-q">
+      <div class="p-qstem">Question ${q.id}. ${q.stem}</div>
+      <div class="p-vi">${q.viStem}</div>
+      <div class="p-opts">${opts}</div>
+      <div class="p-exp"><b>Đáp án ${LETTERS[q.ans]}:</b> ${escapeHtml(q.exp)}</div>
+      <div class="p-trap"><b>[TRAP]</b> ${escapeHtml(q.trap)}</div>
+      <div class="p-extra"><b>Colloc:</b> ${colloc} | <b>Vocab:</b> ${vocab}</div>
+    </div>`;
+  }).join('');
+
+  runPrint('Synonyms_Code003_Answer_Key', `
+    <div class="p-stripe"></div>
+    <div class="p-header">
+      <div><h1>ENGLISH SYNONYMS PRACTICE — CODE 003 (TEACHER ANSWER KEY)</h1><div class="p-sub">Abhiuyen - Practice makes perfect · 50 Questions · Complete Explanations &amp; Traps</div></div>
+      <div class="p-stamp">KEY: 003 (GV)</div>
+    </div>
+    ${buildQuickKeyTable()}
+    ${cards}
+    <div class="p-foot"><span>Abhiuyen - Practice makes perfect</span><span>&copy; 2026 MS. UYEN English · All Rights Reserved · Không sao chép và phân phối thương mại trái phép</span></div>
+  `);
+}
+
+function printSubmissionPdf() {
+  const s = state.lastSubmission;
+  if (!s) return;
+  const rows = PARTS.map(p => {
+    const d = s.partStats[p];
+    return `<tr><td><b>${p}</b></td><td>${d.ok}</td><td>${d.bad}</td><td>${d.skip}</td><td><b>${d.ok}/${d.total}</b></td></tr>`;
+  }).join('');
+  const cards = QUESTIONS.map(q => {
+    const pick = state.testAns[q.id];
+    const opts = q.opts.map((o, idx) => {
+      let cls = '';
+      if (idx === q.ans) cls = 'ans-ok';
+      else if (pick === idx) cls = 'ans-bad';
+      return `<div class="${cls}">${LETTERS[idx]}. ${escapeHtml(o)}</div>`;
+    }).join('');
+    return `<div class="p-q">
+      <div class="p-qstem">Question ${q.id}. ${q.stem} <span style="float:right;color:${pick===q.ans?'#065F46':'#DC2626'}">${pick===q.ans?'✓':'✗ ('+(pick===undefined?'Skip':LETTERS[pick])+' → '+LETTERS[q.ans]+')'}</span></div>
+      <div class="p-opts">${opts}</div>
+      <div class="p-exp">${escapeHtml(q.exp)}</div>
+    </div>`;
+  }).join('');
+
+  runPrint('Synonyms_Code003_Submission_Report', `
+    <div class="p-stripe"></div>
+    <div class="p-header">
+      <div><h1>SUBMISSION REPORT — EXAM CODE 003</h1><div class="p-sub">Candidate: ${escapeHtml(s.name)} | Class: ${escapeHtml(s.cls)} | ID: ${escapeHtml(s.id)} | Time: ${s.elapsed}</div></div>
+      <div class="p-stamp red">${s.score10} / 10.0</div>
+    </div>
+    <div class="p-score-box">
+      ${buildDonutSvg(s.correct, s.wrong, s.skipped, 50, 108)}
+      <div style="flex:1;">
+        <div style="font-size:13px;font-weight:700;margin-bottom:6px;">Score Summary: ${s.correct}/50 Correct · ${s.wrong} Wrong · ${s.skipped} Skipped · Accuracy ${s.acc}%</div>
+        <table class="p-key-grid"><thead><tr><th>Part</th><th>OK</th><th>Wrong</th><th>Skip</th><th>Raw</th></tr></thead><tbody>${rows}</tbody></table>
+      </div>
+    </div>
+    ${buildQuickKeyTable(state.testAns)}
+    ${cards}
+    <div class="p-foot"><span>Submitted: ${escapeHtml(s.submittedAt)} · Abhiuyen - Practice makes perfect</span><span>&copy; 2026 MS. UYEN English · All Rights Reserved · Không sao chép và phân phối thương mại trái phép</span></div>
+  `);
+}
+
+function printVocabPdf() {
+  if (!state.vocab.length) { showToast('Vocabulary Notebook is empty.'); return; }
+  const rows = state.vocab.map((v, i) => `<tr><td>${i+1}</td><td><b>${escapeHtml(v.term)}</b></td><td>${escapeHtml(v.note || '')}</td><td>${v.qid ? 'Q'+v.qid : '—'}</td></tr>`).join('');
+  runPrint('Synonyms_Code003_Vocab_Notebook', `
+    <div class="p-stripe"></div>
+    <div class="p-header">
+      <div><h1>VOCABULARY NOTEBOOK — EXAM CODE 003</h1><div class="p-sub">Abhiuyen - Practice makes perfect · Saved Terms (${state.vocab.length})</div></div>
+      <div class="p-stamp">VOCAB 003</div>
+    </div>
+    <table class="p-vocab-table">
+      <thead><tr><th style="width:40px;">#</th><th>Word / Phrase</th><th>Meaning / Note</th><th style="width:65px;">Source</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+    <div class="p-foot"><span>Abhiuyen - Practice makes perfect</span><span>&copy; 2026 MS. UYEN English · All Rights Reserved · Không sao chép và phân phối thương mại trái phép</span></div>
+  `);
+}
+
+// ===== HELPERS =====
+function openModal(id) { document.getElementById(id).classList.add('show'); }
+function closeModal(id) { document.getElementById(id).classList.remove('show'); }
+let toastTimer = null;
+function showToast(msg) {
+  const el = document.getElementById('toast');
+  el.textContent = msg;
+  el.classList.add('show');
+  if (toastTimer) clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove('show'), 2600);
+}
+function escapeHtml(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function escapeAttr(s) { return escapeHtml(s).replace(/'/g,'&#39;'); }
+function jsStr(s) { return JSON.stringify(String(s)).replace(/</g,'\\u003c').replace(/"/g,'&quot;'); }
+
+init();
+</script>
+</body>
+</html>
